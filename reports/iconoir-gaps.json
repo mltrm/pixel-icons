@@ -1,0 +1,2611 @@
+{
+  "summary": {
+    "date": "2026-12-08",
+    "lucideVersion": "1.89.0",
+    "lucideLabVersion": "0.22.0",
+    "iconoirVersion": "7.12.2",
+    "lucideMainCanonical": 2181,
+    "lucideLabIcons": 359,
+    "lucideCanonical": 2540,
+    "lucideNamesIncludingAliases": 2865,
+    "pixelComponents": 2543,
+    "iconoirRegularConcepts": 1383,
+    "iconoirSolidVariants": 288,
+    "covered": 1097,
+    "gapCandidates": 286,
+    "categories": {
+      "Brands and platforms": 76,
+      "CAD and 3D modeling": 29,
+      "Gestures and touch": 9,
+      "Animation and playback": 10,
+      "Faces and expressions": 16,
+      "File formats": 11,
+      "Finance and shopping": 11,
+      "Security and authentication": 15,
+      "Devices and connectivity": 50,
+      "Home food and family": 6,
+      "Clothing and laundry": 2,
+      "Sports and games": 9,
+      "Nature and environment": 4,
+      "Geometry and signals": 16,
+      "Interface states and tools": 22
+    },
+    "method": "Compare regular icon concepts against all canonical Lucide main and Lab names, aliases, existing Pixel names, and reviewed functional synonyms. Ignore purely stylistic/container differences. Count distinct brands, domain concepts, gestures and meaningful states without a single practical equivalent. Solid variants do not add concepts. Related Lucide suggestions are partial alternatives, not matches."
+  },
+  "icons": [
+    {
+      "name": "adobe-after-effects",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/adobe-after-effects",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "adobe-illustrator",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/adobe-illustrator",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "adobe-indesign",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/adobe-indesign",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "adobe-lightroom",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/adobe-lightroom",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "adobe-photoshop",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/adobe-photoshop",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "adobe-xd",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/adobe-xd",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "app-store",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/app-store",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "apple-shortcuts",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/apple-shortcuts",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "apple-swift",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/apple-swift",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "asana",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/asana",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "behance",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/behance",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "behance-tag",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/behance-tag",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "bitbucket",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/bitbucket",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "codepen",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/codepen",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "css3",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/css3",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "discord",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/discord",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "dogecoin-circle",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/dogecoin-circle",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "dogecoin-rotate-out",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/dogecoin-rotate-out",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "dribbble",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/dribbble",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "ethereum-circle",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/ethereum-circle",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "ethereum-rotate-out",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/ethereum-rotate-out",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "facebook",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/facebook",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "facebook-tag",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/facebook-tag",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "figma",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/figma",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "finder",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/finder",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "github",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/github",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "github-circle",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/github-circle",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "gitlab-full",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/gitlab-full",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "google",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/google",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "google-circle",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/google-circle",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "google-docs",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/google-docs",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "google-drive",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/google-drive",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "google-drive-check",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/google-drive-check",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "google-drive-sync",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/google-drive-sync",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "google-drive-warning",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/google-drive-warning",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "google-home",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/google-home",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "google-one",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/google-one",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "html5",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/html5",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "iconoir",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/iconoir",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "instagram",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/instagram",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "linear",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/linear",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "linkedin",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/linkedin",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "linux",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/linux",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "litecoin-circle",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/litecoin-circle",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "litecoin-rotate-out",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/litecoin-rotate-out",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "mastercard-card",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/mastercard-card",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "mastodon",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/mastodon",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "medium",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/medium",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "npm",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/npm",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "npm-square",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/npm-square",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "open-vpn",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/open-vpn",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "paypal",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/paypal",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "peerlist",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/peerlist",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "pinterest",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/pinterest",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "pocket",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/pocket",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "polar-sh",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/polar-sh",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "snapchat",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/snapchat",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "spotify",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/spotify",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "stackoverflow",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/stackoverflow",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "telegram",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/telegram",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "telegram-circle",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/telegram-circle",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "threads",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/threads",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "tiktok",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/tiktok",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "trello",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/trello",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "twitter",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/twitter",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "unity",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/unity",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "unity-5",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/unity-5",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "vue-js",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/vue-js",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "whatsapp",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/whatsapp",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "windows",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/windows",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "xbox-a",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/xbox-a",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "xbox-b",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/xbox-b",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "xbox-x",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/xbox-x",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "xbox-y",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/xbox-y",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "yelp",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/yelp",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "youtube",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/youtube",
+      "category": "Brands and platforms",
+      "relatedLucide": null,
+      "reason": "Distinct brand/platform or branded status. A generic app or another brand does not replace this identity.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "arc-3d",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/arc-3d",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "arc-3d-center-point",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/arc-3d-center-point",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "constrained-surface",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/constrained-surface",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "cube-bandage",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/cube-bandage",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "cube-cut-with-curve",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/cube-cut-with-curve",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "cube-dots",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/cube-dots",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "cube-hole",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/cube-hole",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "cube-replace-face",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/cube-replace-face",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "cube-scan",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/cube-scan",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "depth",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/depth",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": "layers",
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "ellipse-3d",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/ellipse-3d",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "ellipse-3d-three-points",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/ellipse-3d-three-points",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "extrude",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/extrude",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "face-3d-draft",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/face-3d-draft",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "fillet-3d",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/fillet-3d",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "inclination",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/inclination",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "loft-3d",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/loft-3d",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "orthogonal-view",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/orthogonal-view",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "perspective-view",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/perspective-view",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "pipe-3d",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/pipe-3d",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "project-curve-3d",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/project-curve-3d",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "select-edge-3d",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/select-edge-3d",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "select-face-3d",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/select-face-3d",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "select-point-3d",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/select-point-3d",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "square-3d-corner-to-corner",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/square-3d-corner-to-corner",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "square-3d-from-center",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/square-3d-from-center",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "square-3d-three-points",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/square-3d-three-points",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "sweep-3d",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/sweep-3d",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "xray-view",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/xray-view",
+      "category": "CAD and 3D modeling",
+      "relatedLucide": null,
+      "reason": "Specific CAD operation, projection, topology or 3D selection; Lucide\u2019s general 3D transforms do not express it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "spock-hand-gesture",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/spock-hand-gesture",
+      "category": "Gestures and touch",
+      "relatedLucide": null,
+      "reason": "Specific hand pose or directional touch gesture; a generic hand/pointer loses that action.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "swipe-down-gesture",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/swipe-down-gesture",
+      "category": "Gestures and touch",
+      "relatedLucide": null,
+      "reason": "Specific hand pose or directional touch gesture; a generic hand/pointer loses that action.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "swipe-left-gesture",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/swipe-left-gesture",
+      "category": "Gestures and touch",
+      "relatedLucide": null,
+      "reason": "Specific hand pose or directional touch gesture; a generic hand/pointer loses that action.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "swipe-right-gesture",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/swipe-right-gesture",
+      "category": "Gestures and touch",
+      "relatedLucide": null,
+      "reason": "Specific hand pose or directional touch gesture; a generic hand/pointer loses that action.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "swipe-two-fingers-down-gesture",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/swipe-two-fingers-down-gesture",
+      "category": "Gestures and touch",
+      "relatedLucide": null,
+      "reason": "Specific hand pose or directional touch gesture; a generic hand/pointer loses that action.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "swipe-two-fingers-left-gesture",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/swipe-two-fingers-left-gesture",
+      "category": "Gestures and touch",
+      "relatedLucide": null,
+      "reason": "Specific hand pose or directional touch gesture; a generic hand/pointer loses that action.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "swipe-two-fingers-right-gesture",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/swipe-two-fingers-right-gesture",
+      "category": "Gestures and touch",
+      "relatedLucide": null,
+      "reason": "Specific hand pose or directional touch gesture; a generic hand/pointer loses that action.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "swipe-two-fingers-up-gesture",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/swipe-two-fingers-up-gesture",
+      "category": "Gestures and touch",
+      "relatedLucide": null,
+      "reason": "Specific hand pose or directional touch gesture; a generic hand/pointer loses that action.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "swipe-up-gesture",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/swipe-up-gesture",
+      "category": "Gestures and touch",
+      "relatedLucide": null,
+      "reason": "Specific hand pose or directional touch gesture; a generic hand/pointer loses that action.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "backward-15-seconds",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/backward-15-seconds",
+      "category": "Animation and playback",
+      "relatedLucide": "rewind",
+      "reason": "Specific keyframe operation or exact 15-second playback interval; the general diamond/seek icons omit it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "forward-15-seconds",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/forward-15-seconds",
+      "category": "Animation and playback",
+      "relatedLucide": "fast-forward",
+      "reason": "Specific keyframe operation or exact 15-second playback interval; the general diamond/seek icons omit it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "keyframe-align-center",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/keyframe-align-center",
+      "category": "Animation and playback",
+      "relatedLucide": "diamond",
+      "reason": "Specific keyframe operation or exact 15-second playback interval; the general diamond/seek icons omit it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "keyframe-align-horizontal",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/keyframe-align-horizontal",
+      "category": "Animation and playback",
+      "relatedLucide": "diamond",
+      "reason": "Specific keyframe operation or exact 15-second playback interval; the general diamond/seek icons omit it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "keyframe-align-vertical",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/keyframe-align-vertical",
+      "category": "Animation and playback",
+      "relatedLucide": "diamond",
+      "reason": "Specific keyframe operation or exact 15-second playback interval; the general diamond/seek icons omit it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "keyframe-position",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/keyframe-position",
+      "category": "Animation and playback",
+      "relatedLucide": "diamond",
+      "reason": "Specific keyframe operation or exact 15-second playback interval; the general diamond/seek icons omit it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "keyframes",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/keyframes",
+      "category": "Animation and playback",
+      "relatedLucide": "layers",
+      "reason": "Specific keyframe operation or exact 15-second playback interval; the general diamond/seek icons omit it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "keyframes-couple",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/keyframes-couple",
+      "category": "Animation and playback",
+      "relatedLucide": "layers",
+      "reason": "Specific keyframe operation or exact 15-second playback interval; the general diamond/seek icons omit it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "keyframes-minus",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/keyframes-minus",
+      "category": "Animation and playback",
+      "relatedLucide": "layers",
+      "reason": "Specific keyframe operation or exact 15-second playback interval; the general diamond/seek icons omit it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "keyframes-plus",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/keyframes-plus",
+      "category": "Animation and playback",
+      "relatedLucide": "layers",
+      "reason": "Specific keyframe operation or exact 15-second playback interval; the general diamond/seek icons omit it.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "emoji-ball",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/emoji-ball",
+      "category": "Faces and expressions",
+      "relatedLucide": "face-slightly-smiling",
+      "reason": "Specific gaze, wink, singing or surprised/thinking expression absent from the Lucide face set.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "emoji-blink-left",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/emoji-blink-left",
+      "category": "Faces and expressions",
+      "relatedLucide": "face-slightly-smiling",
+      "reason": "Specific gaze, wink, singing or surprised/thinking expression absent from the Lucide face set.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "emoji-blink-right",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/emoji-blink-right",
+      "category": "Faces and expressions",
+      "relatedLucide": "face-slightly-smiling",
+      "reason": "Specific gaze, wink, singing or surprised/thinking expression absent from the Lucide face set.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "emoji-look-down",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/emoji-look-down",
+      "category": "Faces and expressions",
+      "relatedLucide": "face-slightly-smiling",
+      "reason": "Specific gaze, wink, singing or surprised/thinking expression absent from the Lucide face set.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "emoji-look-left",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/emoji-look-left",
+      "category": "Faces and expressions",
+      "relatedLucide": "face-slightly-smiling",
+      "reason": "Specific gaze, wink, singing or surprised/thinking expression absent from the Lucide face set.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "emoji-look-right",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/emoji-look-right",
+      "category": "Faces and expressions",
+      "relatedLucide": "face-slightly-smiling",
+      "reason": "Specific gaze, wink, singing or surprised/thinking expression absent from the Lucide face set.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "emoji-look-up",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/emoji-look-up",
+      "category": "Faces and expressions",
+      "relatedLucide": "face-slightly-smiling",
+      "reason": "Specific gaze, wink, singing or surprised/thinking expression absent from the Lucide face set.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "emoji-puzzled",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/emoji-puzzled",
+      "category": "Faces and expressions",
+      "relatedLucide": "face-slightly-smiling",
+      "reason": "Specific gaze, wink, singing or surprised/thinking expression absent from the Lucide face set.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "emoji-sing-left",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/emoji-sing-left",
+      "category": "Faces and expressions",
+      "relatedLucide": "face-slightly-smiling",
+      "reason": "Specific gaze, wink, singing or surprised/thinking expression absent from the Lucide face set.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "emoji-sing-left-note",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/emoji-sing-left-note",
+      "category": "Faces and expressions",
+      "relatedLucide": "face-slightly-smiling",
+      "reason": "Specific gaze, wink, singing or surprised/thinking expression absent from the Lucide face set.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "emoji-sing-right",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/emoji-sing-right",
+      "category": "Faces and expressions",
+      "relatedLucide": "face-slightly-smiling",
+      "reason": "Specific gaze, wink, singing or surprised/thinking expression absent from the Lucide face set.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "emoji-sing-right-note",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/emoji-sing-right-note",
+      "category": "Faces and expressions",
+      "relatedLucide": "face-slightly-smiling",
+      "reason": "Specific gaze, wink, singing or surprised/thinking expression absent from the Lucide face set.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "emoji-surprise",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/emoji-surprise",
+      "category": "Faces and expressions",
+      "relatedLucide": "face-slightly-smiling",
+      "reason": "Specific gaze, wink, singing or surprised/thinking expression absent from the Lucide face set.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "emoji-surprise-alt",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/emoji-surprise-alt",
+      "category": "Faces and expressions",
+      "relatedLucide": "face-slightly-smiling",
+      "reason": "Specific gaze, wink, singing or surprised/thinking expression absent from the Lucide face set.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "emoji-think-left",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/emoji-think-left",
+      "category": "Faces and expressions",
+      "relatedLucide": "face-slightly-smiling",
+      "reason": "Specific gaze, wink, singing or surprised/thinking expression absent from the Lucide face set.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "emoji-think-right",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/emoji-think-right",
+      "category": "Faces and expressions",
+      "relatedLucide": "face-slightly-smiling",
+      "reason": "Specific gaze, wink, singing or surprised/thinking expression absent from the Lucide face set.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "avi-format",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/avi-format",
+      "category": "File formats",
+      "relatedLucide": null,
+      "reason": "Specific file-format label; Lucide has generic file/image/video icons rather than this format symbol.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "gif-format",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/gif-format",
+      "category": "File formats",
+      "relatedLucide": null,
+      "reason": "Specific file-format label; Lucide has generic file/image/video icons rather than this format symbol.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "jpeg-format",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/jpeg-format",
+      "category": "File formats",
+      "relatedLucide": null,
+      "reason": "Specific file-format label; Lucide has generic file/image/video icons rather than this format symbol.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "jpg-format",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/jpg-format",
+      "category": "File formats",
+      "relatedLucide": null,
+      "reason": "Specific file-format label; Lucide has generic file/image/video icons rather than this format symbol.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "mpeg-format",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/mpeg-format",
+      "category": "File formats",
+      "relatedLucide": null,
+      "reason": "Specific file-format label; Lucide has generic file/image/video icons rather than this format symbol.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "png-format",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/png-format",
+      "category": "File formats",
+      "relatedLucide": null,
+      "reason": "Specific file-format label; Lucide has generic file/image/video icons rather than this format symbol.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "raw-format",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/raw-format",
+      "category": "File formats",
+      "relatedLucide": null,
+      "reason": "Specific file-format label; Lucide has generic file/image/video icons rather than this format symbol.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "svg-format",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/svg-format",
+      "category": "File formats",
+      "relatedLucide": null,
+      "reason": "Specific file-format label; Lucide has generic file/image/video icons rather than this format symbol.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "tif-format",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/tif-format",
+      "category": "File formats",
+      "relatedLucide": null,
+      "reason": "Specific file-format label; Lucide has generic file/image/video icons rather than this format symbol.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "tiff-format",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/tiff-format",
+      "category": "File formats",
+      "relatedLucide": null,
+      "reason": "Specific file-format label; Lucide has generic file/image/video icons rather than this format symbol.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "webp-format",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/webp-format",
+      "category": "File formats",
+      "relatedLucide": null,
+      "reason": "Specific file-format label; Lucide has generic file/image/video icons rather than this format symbol.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "bitcoin-rotate-out",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/bitcoin-rotate-out",
+      "category": "Finance and shopping",
+      "relatedLucide": "bitcoin",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "card-lock",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/card-lock",
+      "category": "Finance and shopping",
+      "relatedLucide": "credit-card",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "card-no-access",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/card-no-access",
+      "category": "Finance and shopping",
+      "relatedLucide": "credit-card",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "card-shield",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/card-shield",
+      "category": "Finance and shopping",
+      "relatedLucide": "credit-card",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "shopping-bag-arrow-down",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/shopping-bag-arrow-down",
+      "category": "Finance and shopping",
+      "relatedLucide": "shopping-bag",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "shopping-bag-arrow-up",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/shopping-bag-arrow-up",
+      "category": "Finance and shopping",
+      "relatedLucide": "shopping-bag",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "shopping-bag-check",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/shopping-bag-check",
+      "category": "Finance and shopping",
+      "relatedLucide": "shopping-bag",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "shopping-bag-minus",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/shopping-bag-minus",
+      "category": "Finance and shopping",
+      "relatedLucide": "shopping-bag",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "shopping-bag-plus",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/shopping-bag-plus",
+      "category": "Finance and shopping",
+      "relatedLucide": "shopping-bag",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "shopping-bag-warning",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/shopping-bag-warning",
+      "category": "Finance and shopping",
+      "relatedLucide": "shopping-bag",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "shopping-code-xmark",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/shopping-code-xmark",
+      "category": "Finance and shopping",
+      "relatedLucide": "scan-qr-code",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "fingerprint-check-circle",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/fingerprint-check-circle",
+      "category": "Security and authentication",
+      "relatedLucide": "fingerprint-pattern",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "fingerprint-lock-circle",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/fingerprint-lock-circle",
+      "category": "Security and authentication",
+      "relatedLucide": "fingerprint-pattern",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "fingerprint-xmark-circle",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/fingerprint-xmark-circle",
+      "category": "Security and authentication",
+      "relatedLucide": "fingerprint-pattern",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "key-minus",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/key-minus",
+      "category": "Security and authentication",
+      "relatedLucide": "key",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "key-plus",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/key-plus",
+      "category": "Security and authentication",
+      "relatedLucide": "key",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "key-xmark",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/key-xmark",
+      "category": "Security and authentication",
+      "relatedLucide": "key",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "mobile-fingerprint",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/mobile-fingerprint",
+      "category": "Security and authentication",
+      "relatedLucide": "smartphone",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "password-check",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/password-check",
+      "category": "Security and authentication",
+      "relatedLucide": "square-asterisk",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "password-xmark",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/password-xmark",
+      "category": "Security and authentication",
+      "relatedLucide": "square-asterisk",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "safe-arrow-left",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/safe-arrow-left",
+      "category": "Security and authentication",
+      "relatedLucide": "vault",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "safe-arrow-right",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/safe-arrow-right",
+      "category": "Security and authentication",
+      "relatedLucide": "vault",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "shield-download",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/shield-download",
+      "category": "Security and authentication",
+      "relatedLucide": "shield",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "shield-eye",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/shield-eye",
+      "category": "Security and authentication",
+      "relatedLucide": "shield",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "shield-search",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/shield-search",
+      "category": "Security and authentication",
+      "relatedLucide": "shield",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "shield-upload",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/shield-upload",
+      "category": "Security and authentication",
+      "relatedLucide": "shield",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "antenna-off",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/antenna-off",
+      "category": "Devices and connectivity",
+      "relatedLucide": "antenna",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "antenna-signal-tag",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/antenna-signal-tag",
+      "category": "Devices and connectivity",
+      "relatedLucide": "antenna",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "battery-slash",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/battery-slash",
+      "category": "Devices and connectivity",
+      "relatedLucide": "battery",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "brightness-window",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/brightness-window",
+      "category": "Devices and connectivity",
+      "relatedLucide": null,
+      "reason": "No direct icon found for this distinct concept in the complete Lucide catalog or the existing Pixel library.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "cable-tag",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/cable-tag",
+      "category": "Devices and connectivity",
+      "relatedLucide": "cable",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "cpu-warning",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/cpu-warning",
+      "category": "Devices and connectivity",
+      "relatedLucide": "cpu",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "data-transfer-check",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/data-transfer-check",
+      "category": "Devices and connectivity",
+      "relatedLucide": "arrow-up-down",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "data-transfer-warning",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/data-transfer-warning",
+      "category": "Devices and connectivity",
+      "relatedLucide": "arrow-up-down",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "database-monitor",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/database-monitor",
+      "category": "Devices and connectivity",
+      "relatedLucide": "database",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "database-star",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/database-star",
+      "category": "Devices and connectivity",
+      "relatedLucide": "database",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "database-stats",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/database-stats",
+      "category": "Devices and connectivity",
+      "relatedLucide": "database",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "database-tag",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/database-tag",
+      "category": "Devices and connectivity",
+      "relatedLucide": "database",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "database-warning",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/database-warning",
+      "category": "Devices and connectivity",
+      "relatedLucide": "database",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "dns",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/dns",
+      "category": "Devices and connectivity",
+      "relatedLucide": null,
+      "reason": "No direct icon found for this distinct concept in the complete Lucide catalog or the existing Pixel library.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "drone-charge-full",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/drone-charge-full",
+      "category": "Devices and connectivity",
+      "relatedLucide": "drone",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "drone-charge-half",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/drone-charge-half",
+      "category": "Devices and connectivity",
+      "relatedLucide": "drone",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "drone-charge-low",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/drone-charge-low",
+      "category": "Devices and connectivity",
+      "relatedLucide": "drone",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "drone-check",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/drone-check",
+      "category": "Devices and connectivity",
+      "relatedLucide": "drone",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "drone-landing",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/drone-landing",
+      "category": "Devices and connectivity",
+      "relatedLucide": "drone",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "drone-refresh",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/drone-refresh",
+      "category": "Devices and connectivity",
+      "relatedLucide": "drone",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "drone-take-off",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/drone-take-off",
+      "category": "Devices and connectivity",
+      "relatedLucide": "drone",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "drone-xmark",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/drone-xmark",
+      "category": "Devices and connectivity",
+      "relatedLucide": "drone",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "electronics-transistor",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/electronics-transistor",
+      "category": "Devices and connectivity",
+      "relatedLucide": "microchip",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "hdr",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/hdr",
+      "category": "Devices and connectivity",
+      "relatedLucide": "image",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "headset-bolt",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/headset-bolt",
+      "category": "Devices and connectivity",
+      "relatedLucide": "headset",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "headset-help",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/headset-help",
+      "category": "Devices and connectivity",
+      "relatedLucide": "headset",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "headset-warning",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/headset-warning",
+      "category": "Devices and connectivity",
+      "relatedLucide": "headset",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "ip-address-tag",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/ip-address-tag",
+      "category": "Devices and connectivity",
+      "relatedLucide": null,
+      "reason": "No direct icon found for this distinct concept in the complete Lucide catalog or the existing Pixel library.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "laptop-charging",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/laptop-charging",
+      "category": "Devices and connectivity",
+      "relatedLucide": "laptop",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "laptop-fix",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/laptop-fix",
+      "category": "Devices and connectivity",
+      "relatedLucide": "laptop",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "laptop-warning",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/laptop-warning",
+      "category": "Devices and connectivity",
+      "relatedLucide": "laptop",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "media-video-plus",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/media-video-plus",
+      "category": "Devices and connectivity",
+      "relatedLucide": "video",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "microphone-check",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/microphone-check",
+      "category": "Devices and connectivity",
+      "relatedLucide": "mic",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "microphone-minus",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/microphone-minus",
+      "category": "Devices and connectivity",
+      "relatedLucide": "mic",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "microphone-plus",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/microphone-plus",
+      "category": "Devices and connectivity",
+      "relatedLucide": "mic",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "microphone-warning",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/microphone-warning",
+      "category": "Devices and connectivity",
+      "relatedLucide": "mic",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "mobile-voice",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/mobile-voice",
+      "category": "Devices and connectivity",
+      "relatedLucide": "smartphone",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "pc-warning",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/pc-warning",
+      "category": "Devices and connectivity",
+      "relatedLucide": null,
+      "reason": "No direct icon found for this distinct concept in the complete Lucide catalog or the existing Pixel library.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "pen-connect-bluetooth",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/pen-connect-bluetooth",
+      "category": "Devices and connectivity",
+      "relatedLucide": "pen-tool",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "pen-connect-wifi",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/pen-connect-wifi",
+      "category": "Devices and connectivity",
+      "relatedLucide": "pen-tool",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "pen-tablet-connect-usb",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/pen-tablet-connect-usb",
+      "category": "Devices and connectivity",
+      "relatedLucide": "pen-tool",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "pen-tablet-connect-wifi",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/pen-tablet-connect-wifi",
+      "category": "Devices and connectivity",
+      "relatedLucide": "pen-tool",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "phone-minus",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/phone-minus",
+      "category": "Devices and connectivity",
+      "relatedLucide": "phone",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "phone-plus",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/phone-plus",
+      "category": "Devices and connectivity",
+      "relatedLucide": "phone",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "tv-fix",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/tv-fix",
+      "category": "Devices and connectivity",
+      "relatedLucide": "tv",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "tv-warning",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/tv-warning",
+      "category": "Devices and connectivity",
+      "relatedLucide": "tv",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "voice-check",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/voice-check",
+      "category": "Devices and connectivity",
+      "relatedLucide": "mic",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "voice-lock-circle",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/voice-lock-circle",
+      "category": "Devices and connectivity",
+      "relatedLucide": "mic",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "voice-xmark",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/voice-xmark",
+      "category": "Devices and connectivity",
+      "relatedLucide": "mic",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "wifi-warning",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/wifi-warning",
+      "category": "Devices and connectivity",
+      "relatedLucide": "wifi",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "cellar",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/cellar",
+      "category": "Home food and family",
+      "relatedLucide": "house",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "cooling-square",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/cooling-square",
+      "category": "Home food and family",
+      "relatedLucide": "air-vent",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "crib",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/crib",
+      "category": "Home food and family",
+      "relatedLucide": "baby",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "home-temperature-in",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/home-temperature-in",
+      "category": "Home food and family",
+      "relatedLucide": "house",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "home-temperature-out",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/home-temperature-out",
+      "category": "Home food and family",
+      "relatedLucide": "house",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "lullaby",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/lullaby",
+      "category": "Home food and family",
+      "relatedLucide": "moon",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "sandals",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/sandals",
+      "category": "Clothing and laundry",
+      "relatedLucide": "sport-shoe",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "wash",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/wash",
+      "category": "Clothing and laundry",
+      "relatedLucide": "washing-machine",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "basketball-field",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/basketball-field",
+      "category": "Sports and games",
+      "relatedLucide": "basketball",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "hand-brake",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/hand-brake",
+      "category": "Sports and games",
+      "relatedLucide": null,
+      "reason": "No direct icon found for this distinct concept in the complete Lucide catalog or the existing Pixel library.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "hexagon-dice",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/hexagon-dice",
+      "category": "Sports and games",
+      "relatedLucide": "dices",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "pokeball",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/pokeball",
+      "category": "Sports and games",
+      "relatedLucide": null,
+      "reason": "No direct icon found for this distinct concept in the complete Lucide catalog or the existing Pixel library.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "skateboard",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/skateboard",
+      "category": "Sports and games",
+      "relatedLucide": null,
+      "reason": "No direct icon found for this distinct concept in the complete Lucide catalog or the existing Pixel library.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "skateboarding",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/skateboarding",
+      "category": "Sports and games",
+      "relatedLucide": null,
+      "reason": "No direct icon found for this distinct concept in the complete Lucide catalog or the existing Pixel library.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "stretching",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/stretching",
+      "category": "Sports and games",
+      "relatedLucide": "person-arms-spread",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "treadmill",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/treadmill",
+      "category": "Sports and games",
+      "relatedLucide": null,
+      "reason": "No direct icon found for this distinct concept in the complete Lucide catalog or the existing Pixel library.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "yoga",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/yoga",
+      "category": "Sports and games",
+      "relatedLucide": "person-sitting",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "dew-point",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/dew-point",
+      "category": "Nature and environment",
+      "relatedLucide": "droplets",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "ecology-book",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/ecology-book",
+      "category": "Nature and environment",
+      "relatedLucide": "book",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "jellyfish",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/jellyfish",
+      "category": "Nature and environment",
+      "relatedLucide": "fish",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "watering-soil",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/watering-soil",
+      "category": "Nature and environment",
+      "relatedLucide": "sprout",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "divide-three",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/divide-three",
+      "category": "Geometry and signals",
+      "relatedLucide": null,
+      "reason": "Specific polygon, digit, waveform or point-count symbol; the broader Lucide shapes/signals lose that distinction.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "heptagon",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/heptagon",
+      "category": "Geometry and signals",
+      "relatedLucide": "hexagon",
+      "reason": "Specific polygon, digit, waveform or point-count symbol; the broader Lucide shapes/signals lose that distinction.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "number-0-square",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/number-0-square",
+      "category": "Geometry and signals",
+      "relatedLucide": "numbers",
+      "reason": "Specific polygon, digit, waveform or point-count symbol; the broader Lucide shapes/signals lose that distinction.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "number-1-square",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/number-1-square",
+      "category": "Geometry and signals",
+      "relatedLucide": "numbers",
+      "reason": "Specific polygon, digit, waveform or point-count symbol; the broader Lucide shapes/signals lose that distinction.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "number-2-square",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/number-2-square",
+      "category": "Geometry and signals",
+      "relatedLucide": "numbers",
+      "reason": "Specific polygon, digit, waveform or point-count symbol; the broader Lucide shapes/signals lose that distinction.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "number-3-square",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/number-3-square",
+      "category": "Geometry and signals",
+      "relatedLucide": "numbers",
+      "reason": "Specific polygon, digit, waveform or point-count symbol; the broader Lucide shapes/signals lose that distinction.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "number-4-square",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/number-4-square",
+      "category": "Geometry and signals",
+      "relatedLucide": "numbers",
+      "reason": "Specific polygon, digit, waveform or point-count symbol; the broader Lucide shapes/signals lose that distinction.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "number-5-square",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/number-5-square",
+      "category": "Geometry and signals",
+      "relatedLucide": "numbers",
+      "reason": "Specific polygon, digit, waveform or point-count symbol; the broader Lucide shapes/signals lose that distinction.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "number-6-square",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/number-6-square",
+      "category": "Geometry and signals",
+      "relatedLucide": "numbers",
+      "reason": "Specific polygon, digit, waveform or point-count symbol; the broader Lucide shapes/signals lose that distinction.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "number-7-square",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/number-7-square",
+      "category": "Geometry and signals",
+      "relatedLucide": "numbers",
+      "reason": "Specific polygon, digit, waveform or point-count symbol; the broader Lucide shapes/signals lose that distinction.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "number-8-square",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/number-8-square",
+      "category": "Geometry and signals",
+      "relatedLucide": "numbers",
+      "reason": "Specific polygon, digit, waveform or point-count symbol; the broader Lucide shapes/signals lose that distinction.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "number-9-square",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/number-9-square",
+      "category": "Geometry and signals",
+      "relatedLucide": "numbers",
+      "reason": "Specific polygon, digit, waveform or point-count symbol; the broader Lucide shapes/signals lose that distinction.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "sine-wave",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/sine-wave",
+      "category": "Geometry and signals",
+      "relatedLucide": "audio-waveform",
+      "reason": "Specific polygon, digit, waveform or point-count symbol; the broader Lucide shapes/signals lose that distinction.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "spiral",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/spiral",
+      "category": "Geometry and signals",
+      "relatedLucide": null,
+      "reason": "Specific polygon, digit, waveform or point-count symbol; the broader Lucide shapes/signals lose that distinction.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "square-wave",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/square-wave",
+      "category": "Geometry and signals",
+      "relatedLucide": "audio-waveform",
+      "reason": "Specific polygon, digit, waveform or point-count symbol; the broader Lucide shapes/signals lose that distinction.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "two-points-circle",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/two-points-circle",
+      "category": "Geometry and signals",
+      "relatedLucide": null,
+      "reason": "Specific polygon, digit, waveform or point-count symbol; the broader Lucide shapes/signals lose that distinction.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "auto-flash",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/auto-flash",
+      "category": "Interface states and tools",
+      "relatedLucide": "zap",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "brain-warning",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/brain-warning",
+      "category": "Interface states and tools",
+      "relatedLucide": "brain",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "bubble-download",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/bubble-download",
+      "category": "Interface states and tools",
+      "relatedLucide": "message-circle",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "bubble-income",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/bubble-income",
+      "category": "Interface states and tools",
+      "relatedLucide": "message-circle",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "bubble-outcome",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/bubble-outcome",
+      "category": "Interface states and tools",
+      "relatedLucide": "message-circle",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "bubble-search",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/bubble-search",
+      "category": "Interface states and tools",
+      "relatedLucide": "message-circle",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "bubble-star",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/bubble-star",
+      "category": "Interface states and tools",
+      "relatedLucide": "message-circle",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "bubble-upload",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/bubble-upload",
+      "category": "Interface states and tools",
+      "relatedLucide": "message-circle",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "bus-green",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/bus-green",
+      "category": "Interface states and tools",
+      "relatedLucide": "bus",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "bus-stop",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/bus-stop",
+      "category": "Interface states and tools",
+      "relatedLucide": "bus-front",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "chat-bubble-translate",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/chat-bubble-translate",
+      "category": "Interface states and tools",
+      "relatedLucide": null,
+      "reason": "No direct icon found for this distinct concept in the complete Lucide catalog or the existing Pixel library.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "cloud-bookmark",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/cloud-bookmark",
+      "category": "Interface states and tools",
+      "relatedLucide": "cloud",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "consumable",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/consumable",
+      "category": "Interface states and tools",
+      "relatedLucide": "recycle",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "domotic-warning",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/domotic-warning",
+      "category": "Interface states and tools",
+      "relatedLucide": "house",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "droplet-check",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/droplet-check",
+      "category": "Interface states and tools",
+      "relatedLucide": "droplet",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "energy-usage-window",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/energy-usage-window",
+      "category": "Interface states and tools",
+      "relatedLucide": "monitor-activity",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "folder-warning",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/folder-warning",
+      "category": "Interface states and tools",
+      "relatedLucide": "folder",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "map-xmark",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/map-xmark",
+      "category": "Interface states and tools",
+      "relatedLucide": "map",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "rhombus-arrow-right",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/rhombus-arrow-right",
+      "category": "Interface states and tools",
+      "relatedLucide": null,
+      "reason": "No direct icon found for this distinct concept in the complete Lucide catalog or the existing Pixel library.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "trademark",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/trademark",
+      "category": "Interface states and tools",
+      "relatedLucide": null,
+      "reason": "No direct icon found for this distinct concept in the complete Lucide catalog or the existing Pixel library.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "warning-window",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/warning-window",
+      "category": "Interface states and tools",
+      "relatedLucide": "app-window",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    },
+    {
+      "name": "web-window-energy-consumption",
+      "result": "gap",
+      "iconoirUrl": "https://iconoir.com/icons/web-window-energy-consumption",
+      "category": "Interface states and tools",
+      "relatedLucide": "monitor-activity",
+      "reason": "The related Lucide icon covers the base concept, but no single icon preserves this specific object, operation or state.",
+      "assessment": "Semantic candidate gap; judgment based on the pinned catalog, not an upstream guarantee."
+    }
+  ]
+}

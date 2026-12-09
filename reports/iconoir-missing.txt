@@ -1,0 +1,337 @@
+Iconoir icons without a direct Lucide replacement
+286 candidates · Iconoir 7.12.2 vs Lucide 1.89.0 + Lab 0.22.0 · 8 December 2026
+
+Compare regular icon concepts against all canonical Lucide main and Lab names, aliases, existing Pixel names, and reviewed functional synonyms. Ignore purely stylistic/container differences. Count distinct brands, domain concepts, gestures and meaningful states without a single practical equivalent. Solid variants do not add concepts. Related Lucide suggestions are partial alternatives, not matches.
+
+This is a semantic comparison, not a name-only diff. Review candidates in context; related icons can sometimes suffice for a broader use case.
+
+Brands and platforms (76)
+--------------------
+- adobe-after-effects | https://iconoir.com/icons/adobe-after-effects
+- adobe-illustrator | https://iconoir.com/icons/adobe-illustrator
+- adobe-indesign | https://iconoir.com/icons/adobe-indesign
+- adobe-lightroom | https://iconoir.com/icons/adobe-lightroom
+- adobe-photoshop | https://iconoir.com/icons/adobe-photoshop
+- adobe-xd | https://iconoir.com/icons/adobe-xd
+- app-store | https://iconoir.com/icons/app-store
+- apple-shortcuts | https://iconoir.com/icons/apple-shortcuts
+- apple-swift | https://iconoir.com/icons/apple-swift
+- asana | https://iconoir.com/icons/asana
+- behance | https://iconoir.com/icons/behance
+- behance-tag | https://iconoir.com/icons/behance-tag
+- bitbucket | https://iconoir.com/icons/bitbucket
+- codepen | https://iconoir.com/icons/codepen
+- css3 | https://iconoir.com/icons/css3
+- discord | https://iconoir.com/icons/discord
+- dogecoin-circle | https://iconoir.com/icons/dogecoin-circle
+- dogecoin-rotate-out | https://iconoir.com/icons/dogecoin-rotate-out
+- dribbble | https://iconoir.com/icons/dribbble
+- ethereum-circle | https://iconoir.com/icons/ethereum-circle
+- ethereum-rotate-out | https://iconoir.com/icons/ethereum-rotate-out
+- facebook | https://iconoir.com/icons/facebook
+- facebook-tag | https://iconoir.com/icons/facebook-tag
+- figma | https://iconoir.com/icons/figma
+- finder | https://iconoir.com/icons/finder
+- github | https://iconoir.com/icons/github
+- github-circle | https://iconoir.com/icons/github-circle
+- gitlab-full | https://iconoir.com/icons/gitlab-full
+- google | https://iconoir.com/icons/google
+- google-circle | https://iconoir.com/icons/google-circle
+- google-docs | https://iconoir.com/icons/google-docs
+- google-drive | https://iconoir.com/icons/google-drive
+- google-drive-check | https://iconoir.com/icons/google-drive-check
+- google-drive-sync | https://iconoir.com/icons/google-drive-sync
+- google-drive-warning | https://iconoir.com/icons/google-drive-warning
+- google-home | https://iconoir.com/icons/google-home
+- google-one | https://iconoir.com/icons/google-one
+- html5 | https://iconoir.com/icons/html5
+- iconoir | https://iconoir.com/icons/iconoir
+- instagram | https://iconoir.com/icons/instagram
+- linear | https://iconoir.com/icons/linear
+- linkedin | https://iconoir.com/icons/linkedin
+- linux | https://iconoir.com/icons/linux
+- litecoin-circle | https://iconoir.com/icons/litecoin-circle
+- litecoin-rotate-out | https://iconoir.com/icons/litecoin-rotate-out
+- mastercard-card | https://iconoir.com/icons/mastercard-card
+- mastodon | https://iconoir.com/icons/mastodon
+- medium | https://iconoir.com/icons/medium
+- npm | https://iconoir.com/icons/npm
+- npm-square | https://iconoir.com/icons/npm-square
+- open-vpn | https://iconoir.com/icons/open-vpn
+- paypal | https://iconoir.com/icons/paypal
+- peerlist | https://iconoir.com/icons/peerlist
+- pinterest | https://iconoir.com/icons/pinterest
+- pocket | https://iconoir.com/icons/pocket
+- polar-sh | https://iconoir.com/icons/polar-sh
+- snapchat | https://iconoir.com/icons/snapchat
+- spotify | https://iconoir.com/icons/spotify
+- stackoverflow | https://iconoir.com/icons/stackoverflow
+- telegram | https://iconoir.com/icons/telegram
+- telegram-circle | https://iconoir.com/icons/telegram-circle
+- threads | https://iconoir.com/icons/threads
+- tiktok | https://iconoir.com/icons/tiktok
+- trello | https://iconoir.com/icons/trello
+- twitter | https://iconoir.com/icons/twitter
+- unity | https://iconoir.com/icons/unity
+- unity-5 | https://iconoir.com/icons/unity-5
+- vue-js | https://iconoir.com/icons/vue-js
+- whatsapp | https://iconoir.com/icons/whatsapp
+- windows | https://iconoir.com/icons/windows
+- xbox-a | https://iconoir.com/icons/xbox-a
+- xbox-b | https://iconoir.com/icons/xbox-b
+- xbox-x | https://iconoir.com/icons/xbox-x
+- xbox-y | https://iconoir.com/icons/xbox-y
+- yelp | https://iconoir.com/icons/yelp
+- youtube | https://iconoir.com/icons/youtube
+
+CAD and 3D modeling (29)
+-------------------
+- arc-3d | https://iconoir.com/icons/arc-3d
+- arc-3d-center-point | https://iconoir.com/icons/arc-3d-center-point
+- constrained-surface | https://iconoir.com/icons/constrained-surface
+- cube-bandage | https://iconoir.com/icons/cube-bandage
+- cube-cut-with-curve | https://iconoir.com/icons/cube-cut-with-curve
+- cube-dots | https://iconoir.com/icons/cube-dots
+- cube-hole | https://iconoir.com/icons/cube-hole
+- cube-replace-face | https://iconoir.com/icons/cube-replace-face
+- cube-scan | https://iconoir.com/icons/cube-scan
+- depth | https://iconoir.com/icons/depth | Related only: https://lucide.dev/icons/layers
+- ellipse-3d | https://iconoir.com/icons/ellipse-3d
+- ellipse-3d-three-points | https://iconoir.com/icons/ellipse-3d-three-points
+- extrude | https://iconoir.com/icons/extrude
+- face-3d-draft | https://iconoir.com/icons/face-3d-draft
+- fillet-3d | https://iconoir.com/icons/fillet-3d
+- inclination | https://iconoir.com/icons/inclination
+- loft-3d | https://iconoir.com/icons/loft-3d
+- orthogonal-view | https://iconoir.com/icons/orthogonal-view
+- perspective-view | https://iconoir.com/icons/perspective-view
+- pipe-3d | https://iconoir.com/icons/pipe-3d
+- project-curve-3d | https://iconoir.com/icons/project-curve-3d
+- select-edge-3d | https://iconoir.com/icons/select-edge-3d
+- select-face-3d | https://iconoir.com/icons/select-face-3d
+- select-point-3d | https://iconoir.com/icons/select-point-3d
+- square-3d-corner-to-corner | https://iconoir.com/icons/square-3d-corner-to-corner
+- square-3d-from-center | https://iconoir.com/icons/square-3d-from-center
+- square-3d-three-points | https://iconoir.com/icons/square-3d-three-points
+- sweep-3d | https://iconoir.com/icons/sweep-3d
+- xray-view | https://iconoir.com/icons/xray-view
+
+Gestures and touch (9)
+------------------
+- spock-hand-gesture | https://iconoir.com/icons/spock-hand-gesture
+- swipe-down-gesture | https://iconoir.com/icons/swipe-down-gesture
+- swipe-left-gesture | https://iconoir.com/icons/swipe-left-gesture
+- swipe-right-gesture | https://iconoir.com/icons/swipe-right-gesture
+- swipe-two-fingers-down-gesture | https://iconoir.com/icons/swipe-two-fingers-down-gesture
+- swipe-two-fingers-left-gesture | https://iconoir.com/icons/swipe-two-fingers-left-gesture
+- swipe-two-fingers-right-gesture | https://iconoir.com/icons/swipe-two-fingers-right-gesture
+- swipe-two-fingers-up-gesture | https://iconoir.com/icons/swipe-two-fingers-up-gesture
+- swipe-up-gesture | https://iconoir.com/icons/swipe-up-gesture
+
+Animation and playback (10)
+----------------------
+- backward-15-seconds | https://iconoir.com/icons/backward-15-seconds | Related only: https://lucide.dev/icons/rewind
+- forward-15-seconds | https://iconoir.com/icons/forward-15-seconds | Related only: https://lucide.dev/icons/fast-forward
+- keyframe-align-center | https://iconoir.com/icons/keyframe-align-center | Related only: https://lucide.dev/icons/diamond
+- keyframe-align-horizontal | https://iconoir.com/icons/keyframe-align-horizontal | Related only: https://lucide.dev/icons/diamond
+- keyframe-align-vertical | https://iconoir.com/icons/keyframe-align-vertical | Related only: https://lucide.dev/icons/diamond
+- keyframe-position | https://iconoir.com/icons/keyframe-position | Related only: https://lucide.dev/icons/diamond
+- keyframes | https://iconoir.com/icons/keyframes | Related only: https://lucide.dev/icons/layers
+- keyframes-couple | https://iconoir.com/icons/keyframes-couple | Related only: https://lucide.dev/icons/layers
+- keyframes-minus | https://iconoir.com/icons/keyframes-minus | Related only: https://lucide.dev/icons/layers
+- keyframes-plus | https://iconoir.com/icons/keyframes-plus | Related only: https://lucide.dev/icons/layers
+
+Faces and expressions (16)
+---------------------
+- emoji-ball | https://iconoir.com/icons/emoji-ball | Related only: https://lucide.dev/icons/face-slightly-smiling
+- emoji-blink-left | https://iconoir.com/icons/emoji-blink-left | Related only: https://lucide.dev/icons/face-slightly-smiling
+- emoji-blink-right | https://iconoir.com/icons/emoji-blink-right | Related only: https://lucide.dev/icons/face-slightly-smiling
+- emoji-look-down | https://iconoir.com/icons/emoji-look-down | Related only: https://lucide.dev/icons/face-slightly-smiling
+- emoji-look-left | https://iconoir.com/icons/emoji-look-left | Related only: https://lucide.dev/icons/face-slightly-smiling
+- emoji-look-right | https://iconoir.com/icons/emoji-look-right | Related only: https://lucide.dev/icons/face-slightly-smiling
+- emoji-look-up | https://iconoir.com/icons/emoji-look-up | Related only: https://lucide.dev/icons/face-slightly-smiling
+- emoji-puzzled | https://iconoir.com/icons/emoji-puzzled | Related only: https://lucide.dev/icons/face-slightly-smiling
+- emoji-sing-left | https://iconoir.com/icons/emoji-sing-left | Related only: https://lucide.dev/icons/face-slightly-smiling
+- emoji-sing-left-note | https://iconoir.com/icons/emoji-sing-left-note | Related only: https://lucide.dev/icons/face-slightly-smiling
+- emoji-sing-right | https://iconoir.com/icons/emoji-sing-right | Related only: https://lucide.dev/icons/face-slightly-smiling
+- emoji-sing-right-note | https://iconoir.com/icons/emoji-sing-right-note | Related only: https://lucide.dev/icons/face-slightly-smiling
+- emoji-surprise | https://iconoir.com/icons/emoji-surprise | Related only: https://lucide.dev/icons/face-slightly-smiling
+- emoji-surprise-alt | https://iconoir.com/icons/emoji-surprise-alt | Related only: https://lucide.dev/icons/face-slightly-smiling
+- emoji-think-left | https://iconoir.com/icons/emoji-think-left | Related only: https://lucide.dev/icons/face-slightly-smiling
+- emoji-think-right | https://iconoir.com/icons/emoji-think-right | Related only: https://lucide.dev/icons/face-slightly-smiling
+
+File formats (11)
+------------
+- avi-format | https://iconoir.com/icons/avi-format
+- gif-format | https://iconoir.com/icons/gif-format
+- jpeg-format | https://iconoir.com/icons/jpeg-format
+- jpg-format | https://iconoir.com/icons/jpg-format
+- mpeg-format | https://iconoir.com/icons/mpeg-format
+- png-format | https://iconoir.com/icons/png-format
+- raw-format | https://iconoir.com/icons/raw-format
+- svg-format | https://iconoir.com/icons/svg-format
+- tif-format | https://iconoir.com/icons/tif-format
+- tiff-format | https://iconoir.com/icons/tiff-format
+- webp-format | https://iconoir.com/icons/webp-format
+
+Finance and shopping (11)
+--------------------
+- bitcoin-rotate-out | https://iconoir.com/icons/bitcoin-rotate-out | Related only: https://lucide.dev/icons/bitcoin
+- card-lock | https://iconoir.com/icons/card-lock | Related only: https://lucide.dev/icons/credit-card
+- card-no-access | https://iconoir.com/icons/card-no-access | Related only: https://lucide.dev/icons/credit-card
+- card-shield | https://iconoir.com/icons/card-shield | Related only: https://lucide.dev/icons/credit-card
+- shopping-bag-arrow-down | https://iconoir.com/icons/shopping-bag-arrow-down | Related only: https://lucide.dev/icons/shopping-bag
+- shopping-bag-arrow-up | https://iconoir.com/icons/shopping-bag-arrow-up | Related only: https://lucide.dev/icons/shopping-bag
+- shopping-bag-check | https://iconoir.com/icons/shopping-bag-check | Related only: https://lucide.dev/icons/shopping-bag
+- shopping-bag-minus | https://iconoir.com/icons/shopping-bag-minus | Related only: https://lucide.dev/icons/shopping-bag
+- shopping-bag-plus | https://iconoir.com/icons/shopping-bag-plus | Related only: https://lucide.dev/icons/shopping-bag
+- shopping-bag-warning | https://iconoir.com/icons/shopping-bag-warning | Related only: https://lucide.dev/icons/shopping-bag
+- shopping-code-xmark | https://iconoir.com/icons/shopping-code-xmark | Related only: https://lucide.dev/icons/scan-qr-code
+
+Security and authentication (15)
+---------------------------
+- fingerprint-check-circle | https://iconoir.com/icons/fingerprint-check-circle | Related only: https://lucide.dev/icons/fingerprint-pattern
+- fingerprint-lock-circle | https://iconoir.com/icons/fingerprint-lock-circle | Related only: https://lucide.dev/icons/fingerprint-pattern
+- fingerprint-xmark-circle | https://iconoir.com/icons/fingerprint-xmark-circle | Related only: https://lucide.dev/icons/fingerprint-pattern
+- key-minus | https://iconoir.com/icons/key-minus | Related only: https://lucide.dev/icons/key
+- key-plus | https://iconoir.com/icons/key-plus | Related only: https://lucide.dev/icons/key
+- key-xmark | https://iconoir.com/icons/key-xmark | Related only: https://lucide.dev/icons/key
+- mobile-fingerprint | https://iconoir.com/icons/mobile-fingerprint | Related only: https://lucide.dev/icons/smartphone
+- password-check | https://iconoir.com/icons/password-check | Related only: https://lucide.dev/icons/square-asterisk
+- password-xmark | https://iconoir.com/icons/password-xmark | Related only: https://lucide.dev/icons/square-asterisk
+- safe-arrow-left | https://iconoir.com/icons/safe-arrow-left | Related only: https://lucide.dev/icons/vault
+- safe-arrow-right | https://iconoir.com/icons/safe-arrow-right | Related only: https://lucide.dev/icons/vault
+- shield-download | https://iconoir.com/icons/shield-download | Related only: https://lucide.dev/icons/shield
+- shield-eye | https://iconoir.com/icons/shield-eye | Related only: https://lucide.dev/icons/shield
+- shield-search | https://iconoir.com/icons/shield-search | Related only: https://lucide.dev/icons/shield
+- shield-upload | https://iconoir.com/icons/shield-upload | Related only: https://lucide.dev/icons/shield
+
+Devices and connectivity (50)
+------------------------
+- antenna-off | https://iconoir.com/icons/antenna-off | Related only: https://lucide.dev/icons/antenna
+- antenna-signal-tag | https://iconoir.com/icons/antenna-signal-tag | Related only: https://lucide.dev/icons/antenna
+- battery-slash | https://iconoir.com/icons/battery-slash | Related only: https://lucide.dev/icons/battery
+- brightness-window | https://iconoir.com/icons/brightness-window
+- cable-tag | https://iconoir.com/icons/cable-tag | Related only: https://lucide.dev/icons/cable
+- cpu-warning | https://iconoir.com/icons/cpu-warning | Related only: https://lucide.dev/icons/cpu
+- data-transfer-check | https://iconoir.com/icons/data-transfer-check | Related only: https://lucide.dev/icons/arrow-up-down
+- data-transfer-warning | https://iconoir.com/icons/data-transfer-warning | Related only: https://lucide.dev/icons/arrow-up-down
+- database-monitor | https://iconoir.com/icons/database-monitor | Related only: https://lucide.dev/icons/database
+- database-star | https://iconoir.com/icons/database-star | Related only: https://lucide.dev/icons/database
+- database-stats | https://iconoir.com/icons/database-stats | Related only: https://lucide.dev/icons/database
+- database-tag | https://iconoir.com/icons/database-tag | Related only: https://lucide.dev/icons/database
+- database-warning | https://iconoir.com/icons/database-warning | Related only: https://lucide.dev/icons/database
+- dns | https://iconoir.com/icons/dns
+- drone-charge-full | https://iconoir.com/icons/drone-charge-full | Related only: https://lucide.dev/icons/drone
+- drone-charge-half | https://iconoir.com/icons/drone-charge-half | Related only: https://lucide.dev/icons/drone
+- drone-charge-low | https://iconoir.com/icons/drone-charge-low | Related only: https://lucide.dev/icons/drone
+- drone-check | https://iconoir.com/icons/drone-check | Related only: https://lucide.dev/icons/drone
+- drone-landing | https://iconoir.com/icons/drone-landing | Related only: https://lucide.dev/icons/drone
+- drone-refresh | https://iconoir.com/icons/drone-refresh | Related only: https://lucide.dev/icons/drone
+- drone-take-off | https://iconoir.com/icons/drone-take-off | Related only: https://lucide.dev/icons/drone
+- drone-xmark | https://iconoir.com/icons/drone-xmark | Related only: https://lucide.dev/icons/drone
+- electronics-transistor | https://iconoir.com/icons/electronics-transistor | Related only: https://lucide.dev/icons/microchip
+- hdr | https://iconoir.com/icons/hdr | Related only: https://lucide.dev/icons/image
+- headset-bolt | https://iconoir.com/icons/headset-bolt | Related only: https://lucide.dev/icons/headset
+- headset-help | https://iconoir.com/icons/headset-help | Related only: https://lucide.dev/icons/headset
+- headset-warning | https://iconoir.com/icons/headset-warning | Related only: https://lucide.dev/icons/headset
+- ip-address-tag | https://iconoir.com/icons/ip-address-tag
+- laptop-charging | https://iconoir.com/icons/laptop-charging | Related only: https://lucide.dev/icons/laptop
+- laptop-fix | https://iconoir.com/icons/laptop-fix | Related only: https://lucide.dev/icons/laptop
+- laptop-warning | https://iconoir.com/icons/laptop-warning | Related only: https://lucide.dev/icons/laptop
+- media-video-plus | https://iconoir.com/icons/media-video-plus | Related only: https://lucide.dev/icons/video
+- microphone-check | https://iconoir.com/icons/microphone-check | Related only: https://lucide.dev/icons/mic
+- microphone-minus | https://iconoir.com/icons/microphone-minus | Related only: https://lucide.dev/icons/mic
+- microphone-plus | https://iconoir.com/icons/microphone-plus | Related only: https://lucide.dev/icons/mic
+- microphone-warning | https://iconoir.com/icons/microphone-warning | Related only: https://lucide.dev/icons/mic
+- mobile-voice | https://iconoir.com/icons/mobile-voice | Related only: https://lucide.dev/icons/smartphone
+- pc-warning | https://iconoir.com/icons/pc-warning
+- pen-connect-bluetooth | https://iconoir.com/icons/pen-connect-bluetooth | Related only: https://lucide.dev/icons/pen-tool
+- pen-connect-wifi | https://iconoir.com/icons/pen-connect-wifi | Related only: https://lucide.dev/icons/pen-tool
+- pen-tablet-connect-usb | https://iconoir.com/icons/pen-tablet-connect-usb | Related only: https://lucide.dev/icons/pen-tool
+- pen-tablet-connect-wifi | https://iconoir.com/icons/pen-tablet-connect-wifi | Related only: https://lucide.dev/icons/pen-tool
+- phone-minus | https://iconoir.com/icons/phone-minus | Related only: https://lucide.dev/icons/phone
+- phone-plus | https://iconoir.com/icons/phone-plus | Related only: https://lucide.dev/icons/phone
+- tv-fix | https://iconoir.com/icons/tv-fix | Related only: https://lucide.dev/icons/tv
+- tv-warning | https://iconoir.com/icons/tv-warning | Related only: https://lucide.dev/icons/tv
+- voice-check | https://iconoir.com/icons/voice-check | Related only: https://lucide.dev/icons/mic
+- voice-lock-circle | https://iconoir.com/icons/voice-lock-circle | Related only: https://lucide.dev/icons/mic
+- voice-xmark | https://iconoir.com/icons/voice-xmark | Related only: https://lucide.dev/icons/mic
+- wifi-warning | https://iconoir.com/icons/wifi-warning | Related only: https://lucide.dev/icons/wifi
+
+Home food and family (6)
+--------------------
+- cellar | https://iconoir.com/icons/cellar | Related only: https://lucide.dev/icons/house
+- cooling-square | https://iconoir.com/icons/cooling-square | Related only: https://lucide.dev/icons/air-vent
+- crib | https://iconoir.com/icons/crib | Related only: https://lucide.dev/icons/baby
+- home-temperature-in | https://iconoir.com/icons/home-temperature-in | Related only: https://lucide.dev/icons/house
+- home-temperature-out | https://iconoir.com/icons/home-temperature-out | Related only: https://lucide.dev/icons/house
+- lullaby | https://iconoir.com/icons/lullaby | Related only: https://lucide.dev/icons/moon
+
+Clothing and laundry (2)
+--------------------
+- sandals | https://iconoir.com/icons/sandals | Related only: https://lucide.dev/icons/sport-shoe
+- wash | https://iconoir.com/icons/wash | Related only: https://lucide.dev/icons/washing-machine
+
+Sports and games (9)
+----------------
+- basketball-field | https://iconoir.com/icons/basketball-field | Related only: https://lucide.dev/icons/basketball
+- hand-brake | https://iconoir.com/icons/hand-brake
+- hexagon-dice | https://iconoir.com/icons/hexagon-dice | Related only: https://lucide.dev/icons/dices
+- pokeball | https://iconoir.com/icons/pokeball
+- skateboard | https://iconoir.com/icons/skateboard
+- skateboarding | https://iconoir.com/icons/skateboarding
+- stretching | https://iconoir.com/icons/stretching | Related only: https://lucide.dev/icons/person-arms-spread
+- treadmill | https://iconoir.com/icons/treadmill
+- yoga | https://iconoir.com/icons/yoga | Related only: https://lucide.dev/icons/person-sitting
+
+Nature and environment (4)
+----------------------
+- dew-point | https://iconoir.com/icons/dew-point | Related only: https://lucide.dev/icons/droplets
+- ecology-book | https://iconoir.com/icons/ecology-book | Related only: https://lucide.dev/icons/book
+- jellyfish | https://iconoir.com/icons/jellyfish | Related only: https://lucide.dev/icons/fish
+- watering-soil | https://iconoir.com/icons/watering-soil | Related only: https://lucide.dev/icons/sprout
+
+Geometry and signals (16)
+--------------------
+- divide-three | https://iconoir.com/icons/divide-three
+- heptagon | https://iconoir.com/icons/heptagon | Related only: https://lucide.dev/icons/hexagon
+- number-0-square | https://iconoir.com/icons/number-0-square | Related only: https://lucide.dev/icons/numbers
+- number-1-square | https://iconoir.com/icons/number-1-square | Related only: https://lucide.dev/icons/numbers
+- number-2-square | https://iconoir.com/icons/number-2-square | Related only: https://lucide.dev/icons/numbers
+- number-3-square | https://iconoir.com/icons/number-3-square | Related only: https://lucide.dev/icons/numbers
+- number-4-square | https://iconoir.com/icons/number-4-square | Related only: https://lucide.dev/icons/numbers
+- number-5-square | https://iconoir.com/icons/number-5-square | Related only: https://lucide.dev/icons/numbers
+- number-6-square | https://iconoir.com/icons/number-6-square | Related only: https://lucide.dev/icons/numbers
+- number-7-square | https://iconoir.com/icons/number-7-square | Related only: https://lucide.dev/icons/numbers
+- number-8-square | https://iconoir.com/icons/number-8-square | Related only: https://lucide.dev/icons/numbers
+- number-9-square | https://iconoir.com/icons/number-9-square | Related only: https://lucide.dev/icons/numbers
+- sine-wave | https://iconoir.com/icons/sine-wave | Related only: https://lucide.dev/icons/audio-waveform
+- spiral | https://iconoir.com/icons/spiral
+- square-wave | https://iconoir.com/icons/square-wave | Related only: https://lucide.dev/icons/audio-waveform
+- two-points-circle | https://iconoir.com/icons/two-points-circle
+
+Interface states and tools (22)
+--------------------------
+- auto-flash | https://iconoir.com/icons/auto-flash | Related only: https://lucide.dev/icons/zap
+- brain-warning | https://iconoir.com/icons/brain-warning | Related only: https://lucide.dev/icons/brain
+- bubble-download | https://iconoir.com/icons/bubble-download | Related only: https://lucide.dev/icons/message-circle
+- bubble-income | https://iconoir.com/icons/bubble-income | Related only: https://lucide.dev/icons/message-circle
+- bubble-outcome | https://iconoir.com/icons/bubble-outcome | Related only: https://lucide.dev/icons/message-circle
+- bubble-search | https://iconoir.com/icons/bubble-search | Related only: https://lucide.dev/icons/message-circle
+- bubble-star | https://iconoir.com/icons/bubble-star | Related only: https://lucide.dev/icons/message-circle
+- bubble-upload | https://iconoir.com/icons/bubble-upload | Related only: https://lucide.dev/icons/message-circle
+- bus-green | https://iconoir.com/icons/bus-green | Related only: https://lucide.dev/icons/bus
+- bus-stop | https://iconoir.com/icons/bus-stop | Related only: https://lucide.dev/icons/bus-front
+- chat-bubble-translate | https://iconoir.com/icons/chat-bubble-translate
+- cloud-bookmark | https://iconoir.com/icons/cloud-bookmark | Related only: https://lucide.dev/icons/cloud
+- consumable | https://iconoir.com/icons/consumable | Related only: https://lucide.dev/icons/recycle
+- domotic-warning | https://iconoir.com/icons/domotic-warning | Related only: https://lucide.dev/icons/house
+- droplet-check | https://iconoir.com/icons/droplet-check | Related only: https://lucide.dev/icons/droplet
+- energy-usage-window | https://iconoir.com/icons/energy-usage-window | Related only: https://lucide.dev/icons/monitor-activity
+- folder-warning | https://iconoir.com/icons/folder-warning | Related only: https://lucide.dev/icons/folder
+- map-xmark | https://iconoir.com/icons/map-xmark | Related only: https://lucide.dev/icons/map
+- rhombus-arrow-right | https://iconoir.com/icons/rhombus-arrow-right
+- trademark | https://iconoir.com/icons/trademark
+- warning-window | https://iconoir.com/icons/warning-window | Related only: https://lucide.dev/icons/app-window
+- web-window-energy-consumption | https://iconoir.com/icons/web-window-energy-consumption | Related only: https://lucide.dev/icons/monitor-activity

@@ -1,0 +1,445 @@
+Pixel icons — 200 priority additions from Tabler
+Tabler 3.56.0 · Pixel baseline 2,543 components · 8 December 2026
+
+Start with absent entries in Tabler’s published 300-icon core bundle, recheck practical equivalents, then select broadly useful product, document, commerce and everyday concepts. Official core membership is a popularity signal, not a usage count. The remaining selections and their order are editorial judgments. Exclude known Pixel names, aliases, canonical main/Lab names, cosmetic duplicates and reviewed overlaps. Keep meaningful compound states and format labels when no single direct component exists.
+
+17 selections occur in Tabler’s official core list; 183 are curated additions.
+
+Recommended order
+=================
+001. brand-instagram | Brands and integrations | Tabler core | https://tabler.io/icons/icon/brand-instagram
+002. brand-whatsapp | Brands and integrations | Tabler core | https://tabler.io/icons/icon/brand-whatsapp
+003. brand-facebook | Brands and integrations | Tabler core | https://tabler.io/icons/icon/brand-facebook
+004. brand-linkedin | Brands and integrations | Tabler core | https://tabler.io/icons/icon/brand-linkedin
+005. brand-youtube | Brands and integrations | Tabler core | https://tabler.io/icons/icon/brand-youtube
+006. file-type-pdf | Files, documents and editing | Tabler core | https://tabler.io/icons/icon/file-type-pdf
+007. brand-x | Brands and integrations | Tabler core | https://tabler.io/icons/icon/brand-x
+008. brand-github | Brands and integrations | Tabler core | https://tabler.io/icons/icon/brand-github
+009. brand-apple | Brands and integrations | Tabler core | https://tabler.io/icons/icon/brand-apple
+010. brand-telegram | Brands and integrations | Tabler core | https://tabler.io/icons/icon/brand-telegram
+011. brand-google | Brands and integrations | Tabler core | https://tabler.io/icons/icon/brand-google
+012. report-money | Files, documents and editing | Tabler core | https://tabler.io/icons/icon/report-money
+013. brand-tiktok | Brands and integrations | Tabler core | https://tabler.io/icons/icon/brand-tiktok
+014. brand-android | Brands and integrations | Tabler core | https://tabler.io/icons/icon/brand-android
+015. trash-x | Commerce and payments | Tabler core | https://tabler.io/icons/icon/trash-x
+016. file-type-xls | Files, documents and editing | Tabler core | https://tabler.io/icons/icon/file-type-xls
+017. brand-speedtest | Brands and integrations | Tabler core | https://tabler.io/icons/icon/brand-speedtest
+018. auth-2fa | Security and authentication | Curated addition | https://tabler.io/icons/icon/auth-2fa
+019. fingerprint-off | Security and authentication | Curated addition | https://tabler.io/icons/icon/fingerprint-off
+020. password-fingerprint | Security and authentication | Curated addition | https://tabler.io/icons/icon/password-fingerprint
+021. password-mobile-phone | Security and authentication | Curated addition | https://tabler.io/icons/icon/password-mobile-phone
+022. password-user | Security and authentication | Curated addition | https://tabler.io/icons/icon/password-user
+023. lock-check | Security and authentication | Curated addition | https://tabler.io/icons/icon/lock-check
+024. lock-plus | Security and authentication | Curated addition | https://tabler.io/icons/icon/lock-plus
+025. lock-minus | Security and authentication | Curated addition | https://tabler.io/icons/icon/lock-minus
+026. lock-x | Security and authentication | Curated addition | https://tabler.io/icons/icon/lock-x
+027. lock-search | Security and authentication | Curated addition | https://tabler.io/icons/icon/lock-search
+028. shield-search | Security and authentication | Curated addition | https://tabler.io/icons/icon/shield-search
+029. shield-code | Security and authentication | Curated addition | https://tabler.io/icons/icon/shield-code
+030. shield-bolt | Security and authentication | Curated addition | https://tabler.io/icons/icon/shield-bolt
+031. face-id-error | Security and authentication | Curated addition | https://tabler.io/icons/icon/face-id-error
+032. cloud-lock | Security and authentication | Curated addition | https://tabler.io/icons/icon/cloud-lock
+033. cloud-network | Security and authentication | Curated addition | https://tabler.io/icons/icon/cloud-network
+034. mail-off | Messages and notifications | Curated addition | https://tabler.io/icons/icon/mail-off
+035. mail-cog | Messages and notifications | Curated addition | https://tabler.io/icons/icon/mail-cog
+036. mail-heart | Messages and notifications | Curated addition | https://tabler.io/icons/icon/mail-heart
+037. mail-star | Messages and notifications | Curated addition | https://tabler.io/icons/icon/mail-star
+038. mail-ai | Messages and notifications | Curated addition | https://tabler.io/icons/icon/mail-ai
+039. message-search | Messages and notifications | Curated addition | https://tabler.io/icons/icon/message-search
+040. message-language | Messages and notifications | Curated addition | https://tabler.io/icons/icon/message-language
+041. message-user | Messages and notifications | Curated addition | https://tabler.io/icons/icon/message-user
+042. message-star | Messages and notifications | Curated addition | https://tabler.io/icons/icon/message-star
+043. message-pin | Messages and notifications | Curated addition | https://tabler.io/icons/icon/message-pin
+044. message-ai | Messages and notifications | Curated addition | https://tabler.io/icons/icon/message-ai
+045. phone-check | Messages and notifications | Curated addition | https://tabler.io/icons/icon/phone-check
+046. phone-plus | Messages and notifications | Curated addition | https://tabler.io/icons/icon/phone-plus
+047. phone-pause | Messages and notifications | Curated addition | https://tabler.io/icons/icon/phone-pause
+048. bell-cog | Messages and notifications | Curated addition | https://tabler.io/icons/icon/bell-cog
+049. bell-star | Messages and notifications | Curated addition | https://tabler.io/icons/icon/bell-star
+050. bell-pause | Messages and notifications | Curated addition | https://tabler.io/icons/icon/bell-pause
+051. bell-exclamation | Messages and notifications | Curated addition | https://tabler.io/icons/icon/bell-exclamation
+052. send-off | Messages and notifications | Curated addition | https://tabler.io/icons/icon/send-off
+053. alarm-snooze | Messages and notifications | Curated addition | https://tabler.io/icons/icon/alarm-snooze
+054. calendar-user | Messages and notifications | Curated addition | https://tabler.io/icons/icon/calendar-user
+055. calendar-exclamation | Messages and notifications | Curated addition | https://tabler.io/icons/icon/calendar-exclamation
+056. calendar-question | Messages and notifications | Curated addition | https://tabler.io/icons/icon/calendar-question
+057. users-plus | Messages and notifications | Curated addition | https://tabler.io/icons/icon/users-plus
+058. mail-key | Messages and notifications | Curated addition | https://tabler.io/icons/icon/mail-key
+059. shopping-cart-check | Commerce and payments | Curated addition | https://tabler.io/icons/icon/shopping-cart-check
+060. shopping-cart-x | Commerce and payments | Curated addition | https://tabler.io/icons/icon/shopping-cart-x
+061. shopping-cart-off | Commerce and payments | Curated addition | https://tabler.io/icons/icon/shopping-cart-off
+062. shopping-cart-search | Commerce and payments | Curated addition | https://tabler.io/icons/icon/shopping-cart-search
+063. shopping-cart-heart | Commerce and payments | Curated addition | https://tabler.io/icons/icon/shopping-cart-heart
+064. shopping-cart-discount | Commerce and payments | Curated addition | https://tabler.io/icons/icon/shopping-cart-discount
+065. shopping-bag-check | Commerce and payments | Curated addition | https://tabler.io/icons/icon/shopping-bag-check
+066. shopping-bag-plus | Commerce and payments | Curated addition | https://tabler.io/icons/icon/shopping-bag-plus
+067. shopping-bag-minus | Commerce and payments | Curated addition | https://tabler.io/icons/icon/shopping-bag-minus
+068. credit-card-refund | Commerce and payments | Curated addition | https://tabler.io/icons/icon/credit-card-refund
+069. credit-card-off | Commerce and payments | Curated addition | https://tabler.io/icons/icon/credit-card-off
+070. receipt-refund | Commerce and payments | Curated addition | https://tabler.io/icons/icon/receipt-refund
+071. receipt-tax | Commerce and payments | Curated addition | https://tabler.io/icons/icon/receipt-tax
+072. cash-register | Commerce and payments | Curated addition | https://tabler.io/icons/icon/cash-register
+073. wallet-off | Commerce and payments | Curated addition | https://tabler.io/icons/icon/wallet-off
+074. package-export | Commerce and payments | Curated addition | https://tabler.io/icons/icon/package-export
+075. package-import | Commerce and payments | Curated addition | https://tabler.io/icons/icon/package-import
+076. truck-return | Commerce and payments | Curated addition | https://tabler.io/icons/icon/truck-return
+077. file-type-docx | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/file-type-docx
+078. file-type-csv | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/file-type-csv
+079. file-type-ppt | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/file-type-ppt
+080. file-type-svg | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/file-type-svg
+081. file-type-png | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/file-type-png
+082. file-type-jpg | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/file-type-jpg
+083. file-type-zip | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/file-type-zip
+084. page-break | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/page-break
+085. text-direction-ltr | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/text-direction-ltr
+086. text-direction-rtl | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/text-direction-rtl
+087. text-width | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/text-width
+088. overline | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/overline
+089. float-left | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/float-left
+090. float-right | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/float-right
+091. freeze-column | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/freeze-column
+092. freeze-row | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/freeze-row
+093. clipboard-data | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/clipboard-data
+094. file-scissors | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/file-scissors
+095. file-info | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/file-info
+096. file-vector | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/file-vector
+097. report-medical | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/report-medical
+098. file-type-txt | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/file-type-txt
+099. file-type-html | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/file-type-html
+100. file-type-js | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/file-type-js
+101. file-type-css | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/file-type-css
+102. file-type-sql | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/file-type-sql
+103. markdown | Files, documents and editing | Curated addition | https://tabler.io/icons/icon/markdown
+104. api | Data, charts and development | Curated addition | https://tabler.io/icons/icon/api
+105. a-b | Data, charts and development | Curated addition | https://tabler.io/icons/icon/a-b
+106. chart-funnel | Data, charts and development | Curated addition | https://tabler.io/icons/icon/chart-funnel
+107. chart-treemap | Data, charts and development | Curated addition | https://tabler.io/icons/icon/chart-treemap
+108. chart-bubble | Data, charts and development | Curated addition | https://tabler.io/icons/icon/chart-bubble
+109. schema | Data, charts and development | Curated addition | https://tabler.io/icons/icon/schema
+110. relation-one-to-one | Data, charts and development | Curated addition | https://tabler.io/icons/icon/relation-one-to-one
+111. relation-one-to-many | Data, charts and development | Curated addition | https://tabler.io/icons/icon/relation-one-to-many
+112. relation-many-to-many | Data, charts and development | Curated addition | https://tabler.io/icons/icon/relation-many-to-many
+113. database-off | Data, charts and development | Curated addition | https://tabler.io/icons/icon/database-off
+114. database-exclamation | Data, charts and development | Curated addition | https://tabler.io/icons/icon/database-exclamation
+115. database-code | Data, charts and development | Curated addition | https://tabler.io/icons/icon/database-code
+116. database-leak | Data, charts and development | Curated addition | https://tabler.io/icons/icon/database-leak
+117. table-search | Data, charts and development | Curated addition | https://tabler.io/icons/icon/table-search
+118. table-plus | Data, charts and development | Curated addition | https://tabler.io/icons/icon/table-plus
+119. table-minus | Data, charts and development | Curated addition | https://tabler.io/icons/icon/table-minus
+120. table-check | Data, charts and development | Curated addition | https://tabler.io/icons/icon/table-check
+121. table-x | Data, charts and development | Curated addition | https://tabler.io/icons/icon/table-x
+122. serverless | Data, charts and development | Curated addition | https://tabler.io/icons/icon/serverless
+123. mcp | Data, charts and development | Curated addition | https://tabler.io/icons/icon/mcp
+124. table-share | Data, charts and development | Curated addition | https://tabler.io/icons/icon/table-share
+125. table-off | Data, charts and development | Curated addition | https://tabler.io/icons/icon/table-off
+126. device-desktop-code | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/device-desktop-code
+127. device-desktop-search | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/device-desktop-search
+128. device-mobile-message | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/device-mobile-message
+129. device-mobile-check | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/device-mobile-check
+130. device-mobile-off | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/device-mobile-off
+131. device-mobile-cog | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/device-mobile-cog
+132. device-laptop-off | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/device-laptop-off
+133. printer-off | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/printer-off
+134. battery-off | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/battery-off
+135. battery-eco | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/battery-eco
+136. remote-control | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/remote-control
+137. dual-screen | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/dual-screen
+138. keyboard-hide | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/keyboard-hide
+139. keyboard-show | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/keyboard-show
+140. blur | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/blur
+141. layers-linked | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/layers-linked
+142. mask | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/mask
+143. noise-reduction | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/noise-reduction
+144. crop-16-9 | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/crop-16-9
+145. crop-1-1 | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/crop-1-1
+146. edit-bulk | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/edit-bulk
+147. download-off | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/download-off
+148. qrcode-off | Devices and creative tools | Curated addition | https://tabler.io/icons/icon/qrcode-off
+149. dental | Health and accessibility | Curated addition | https://tabler.io/icons/icon/dental
+150. lungs | Health and accessibility | Curated addition | https://tabler.io/icons/icon/lungs
+151. crutches | Health and accessibility | Curated addition | https://tabler.io/icons/icon/crutches
+152. prescription | Health and accessibility | Curated addition | https://tabler.io/icons/icon/prescription
+153. face-mask | Health and accessibility | Curated addition | https://tabler.io/icons/icon/face-mask
+154. braille | Health and accessibility | Curated addition | https://tabler.io/icons/icon/braille
+155. massage | Health and accessibility | Curated addition | https://tabler.io/icons/icon/massage
+156. physiotherapist | Health and accessibility | Curated addition | https://tabler.io/icons/icon/physiotherapist
+157. fall | Health and accessibility | Curated addition | https://tabler.io/icons/icon/fall
+158. bus-stop | Travel, places and home | Curated addition | https://tabler.io/icons/icon/bus-stop
+159. traffic-lights | Travel, places and home | Curated addition | https://tabler.io/icons/icon/traffic-lights
+160. car-crash | Travel, places and home | Curated addition | https://tabler.io/icons/icon/car-crash
+161. car-door | Travel, places and home | Curated addition | https://tabler.io/icons/icon/car-door
+162. building-airport | Travel, places and home | Curated addition | https://tabler.io/icons/icon/building-airport
+163. building-stadium | Travel, places and home | Curated addition | https://tabler.io/icons/icon/building-stadium
+164. fire-hydrant | Travel, places and home | Curated addition | https://tabler.io/icons/icon/fire-hydrant
+165. firetruck | Travel, places and home | Curated addition | https://tabler.io/icons/icon/firetruck
+166. ferry | Travel, places and home | Curated addition | https://tabler.io/icons/icon/ferry
+167. speedboat | Travel, places and home | Curated addition | https://tabler.io/icons/icon/speedboat
+168. parachute | Travel, places and home | Curated addition | https://tabler.io/icons/icon/parachute
+169. e-passport | Travel, places and home | Curated addition | https://tabler.io/icons/icon/e-passport
+170. door-hanger | Travel, places and home | Curated addition | https://tabler.io/icons/icon/door-hanger
+171. home-eco | Travel, places and home | Curated addition | https://tabler.io/icons/icon/home-eco
+172. vacuum-cleaner | Travel, places and home | Curated addition | https://tabler.io/icons/icon/vacuum-cleaner
+173. mushroom | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/mushroom
+174. baguette | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/baguette
+175. salt | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/salt
+176. dumpling | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/dumpling
+177. dog-bowl | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/dog-bowl
+178. grill-fork | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/grill-fork
+179. leaf-maple | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/leaf-maple
+180. acorn | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/acorn
+181. wood | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/wood
+182. meteor | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/meteor
+183. volcano | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/volcano
+184. skateboard | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/skateboard
+185. treadmill | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/treadmill
+186. stretching | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/stretching
+187. scoreboard | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/scoreboard
+188. sport-billiard | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/sport-billiard
+189. hand-finger-left | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/hand-finger-left
+190. hand-finger-right | Food, nature and recreation | Curated addition | https://tabler.io/icons/icon/hand-finger-right
+191. brand-figma | Brands and integrations | Curated addition | https://tabler.io/icons/icon/brand-figma
+192. brand-slack | Brands and integrations | Curated addition | https://tabler.io/icons/icon/brand-slack
+193. brand-discord | Brands and integrations | Curated addition | https://tabler.io/icons/icon/brand-discord
+194. brand-paypal | Brands and integrations | Curated addition | https://tabler.io/icons/icon/brand-paypal
+195. brand-stripe | Brands and integrations | Curated addition | https://tabler.io/icons/icon/brand-stripe
+196. brand-openai | Brands and integrations | Curated addition | https://tabler.io/icons/icon/brand-openai
+197. brand-google-drive | Brands and integrations | Curated addition | https://tabler.io/icons/icon/brand-google-drive
+198. mood-cry | Expressions and reactions | Curated addition | https://tabler.io/icons/icon/mood-cry
+199. mood-surprised | Expressions and reactions | Curated addition | https://tabler.io/icons/icon/mood-surprised
+200. mood-wink | Expressions and reactions | Curated addition | https://tabler.io/icons/icon/mood-wink
+
+By category
+===========
+
+Security and authentication (16)
+Common sign-in, permission and account-security states that benefit from an explicit symbol.
+018. auth-2fa
+019. fingerprint-off
+020. password-fingerprint
+021. password-mobile-phone
+022. password-user
+023. lock-check
+024. lock-plus
+025. lock-minus
+026. lock-x
+027. lock-search
+028. shield-search
+029. shield-code
+030. shield-bolt
+031. face-id-error
+032. cloud-lock
+033. cloud-network
+
+Messages and notifications (25)
+Frequent inbox, chat, call and notification actions in communication and collaboration products.
+034. mail-off
+035. mail-cog
+036. mail-heart
+037. mail-star
+038. mail-ai
+039. message-search
+040. message-language
+041. message-user
+042. message-star
+043. message-pin
+044. message-ai
+045. phone-check
+046. phone-plus
+047. phone-pause
+048. bell-cog
+049. bell-star
+050. bell-pause
+051. bell-exclamation
+052. send-off
+053. alarm-snooze
+054. calendar-user
+055. calendar-exclamation
+056. calendar-question
+057. users-plus
+058. mail-key
+
+Commerce and payments (19)
+Checkout, shopping, refund and fulfillment states used throughout online stores and payment tools.
+015. trash-x
+059. shopping-cart-check
+060. shopping-cart-x
+061. shopping-cart-off
+062. shopping-cart-search
+063. shopping-cart-heart
+064. shopping-cart-discount
+065. shopping-bag-check
+066. shopping-bag-plus
+067. shopping-bag-minus
+068. credit-card-refund
+069. credit-card-off
+070. receipt-refund
+071. receipt-tax
+072. cash-register
+073. wallet-off
+074. package-export
+075. package-import
+076. truck-return
+
+Files, documents and editing (30)
+Recognizable document formats, document workflows and editing controls that occur across many applications.
+006. file-type-pdf
+012. report-money
+016. file-type-xls
+077. file-type-docx
+078. file-type-csv
+079. file-type-ppt
+080. file-type-svg
+081. file-type-png
+082. file-type-jpg
+083. file-type-zip
+084. page-break
+085. text-direction-ltr
+086. text-direction-rtl
+087. text-width
+088. overline
+089. float-left
+090. float-right
+091. freeze-column
+092. freeze-row
+093. clipboard-data
+094. file-scissors
+095. file-info
+096. file-vector
+097. report-medical
+098. file-type-txt
+099. file-type-html
+100. file-type-js
+101. file-type-css
+102. file-type-sql
+103. markdown
+
+Data, charts and development (22)
+Useful additions for dashboards, developer tools, database administration and product experimentation.
+104. api
+105. a-b
+106. chart-funnel
+107. chart-treemap
+108. chart-bubble
+109. schema
+110. relation-one-to-one
+111. relation-one-to-many
+112. relation-many-to-many
+113. database-off
+114. database-exclamation
+115. database-code
+116. database-leak
+117. table-search
+118. table-plus
+119. table-minus
+120. table-check
+121. table-x
+122. serverless
+123. mcp
+124. table-share
+125. table-off
+
+Devices and creative tools (23)
+Common device-management states and practical controls for design, photography and creative software.
+126. device-desktop-code
+127. device-desktop-search
+128. device-mobile-message
+129. device-mobile-check
+130. device-mobile-off
+131. device-mobile-cog
+132. device-laptop-off
+133. printer-off
+134. battery-off
+135. battery-eco
+136. remote-control
+137. dual-screen
+138. keyboard-hide
+139. keyboard-show
+140. blur
+141. layers-linked
+142. mask
+143. noise-reduction
+144. crop-16-9
+145. crop-1-1
+146. edit-bulk
+147. download-off
+148. qrcode-off
+
+Health and accessibility (9)
+Recognizable healthcare objects, accessibility needs and everyday health services missing as distinct components.
+149. dental
+150. lungs
+151. crutches
+152. prescription
+153. face-mask
+154. braille
+155. massage
+156. physiotherapist
+157. fall
+
+Travel, places and home (15)
+Everyday transport, safety, hospitality and household concepts useful in maps, travel and services products.
+158. bus-stop
+159. traffic-lights
+160. car-crash
+161. car-door
+162. building-airport
+163. building-stadium
+164. fire-hydrant
+165. firetruck
+166. ferry
+167. speedboat
+168. parachute
+169. e-passport
+170. door-hanger
+171. home-eco
+172. vacuum-cleaner
+
+Food, nature and recreation (18)
+Familiar objects and activities that broaden the library beyond interface controls.
+173. mushroom
+174. baguette
+175. salt
+176. dumpling
+177. dog-bowl
+178. grill-fork
+179. leaf-maple
+180. acorn
+181. wood
+182. meteor
+183. volcano
+184. skateboard
+185. treadmill
+186. stretching
+187. scoreboard
+188. sport-billiard
+189. hand-finger-left
+190. hand-finger-right
+
+Brands and integrations (20)
+Recognizable sign-in providers, social networks, developer services and payment integrations. Brand identities are distinct from generic interface symbols.
+001. brand-instagram
+002. brand-whatsapp
+003. brand-facebook
+004. brand-linkedin
+005. brand-youtube
+007. brand-x
+008. brand-github
+009. brand-apple
+010. brand-telegram
+011. brand-google
+013. brand-tiktok
+014. brand-android
+017. brand-speedtest
+191. brand-figma
+192. brand-slack
+193. brand-discord
+194. brand-paypal
+195. brand-stripe
+196. brand-openai
+197. brand-google-drive
+
+Expressions and reactions (3)
+Widely understood emotional expressions useful for feedback, reactions and friendly product interfaces.
+198. mood-cry
+199. mood-surprised
+200. mood-wink

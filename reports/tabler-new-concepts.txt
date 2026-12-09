@@ -1,0 +1,1142 @@
+Tabler — new concept candidates for Pixel
+Tabler 3.56.0 · 1,021 candidates · Pixel baseline 2,543 icons · 8 December 2026
+
+Compare all official Tabler outline icons to Pixel component names, 325 Lucide aliases, all main and Lab icons, reviewed naming translations and functional alternatives. Ignore cosmetic drawing/container variants. Preserve meaningful state, brand, label and domain distinctions. Similarity alone is never treated as proof of coverage. Related Pixel examples are partial alternatives. Candidates need contextual review; these counts are a semantic assessment, not an upstream compatibility claim.
+
+These are candidate gaps. A related base icon may suffice in a broader context.
+
+Animals (3)
+-------
+- dragon | New concepts | https://tabler.io/icons/icon/dragon
+- fish-bone | New concepts | https://tabler.io/icons/icon/fish-bone | Related only: fish
+- horseshoe | New concepts | https://tabler.io/icons/icon/horseshoe
+
+Arrows (52)
+------
+- arrow-autofit-content | New concepts | https://tabler.io/icons/icon/arrow-autofit-content
+- arrow-badge-down | New concepts | https://tabler.io/icons/icon/arrow-badge-down
+- arrow-badge-left | New concepts | https://tabler.io/icons/icon/arrow-badge-left
+- arrow-badge-right | New concepts | https://tabler.io/icons/icon/arrow-badge-right
+- arrow-badge-up | New concepts | https://tabler.io/icons/icon/arrow-badge-up
+- arrow-bar-both | New concepts | https://tabler.io/icons/icon/arrow-bar-both
+- arrow-bear-left | New concepts | https://tabler.io/icons/icon/arrow-bear-left
+- arrow-bear-left-2 | New concepts | https://tabler.io/icons/icon/arrow-bear-left-2
+- arrow-bear-right | New concepts | https://tabler.io/icons/icon/arrow-bear-right
+- arrow-bear-right-2 | New concepts | https://tabler.io/icons/icon/arrow-bear-right-2
+- arrow-capsule | New concepts | https://tabler.io/icons/icon/arrow-capsule
+- arrow-guide | New concepts | https://tabler.io/icons/icon/arrow-guide
+- arrow-ramp-left | New concepts | https://tabler.io/icons/icon/arrow-ramp-left
+- arrow-ramp-left-2 | New concepts | https://tabler.io/icons/icon/arrow-ramp-left-2
+- arrow-ramp-left-3 | New concepts | https://tabler.io/icons/icon/arrow-ramp-left-3
+- arrow-ramp-right | New concepts | https://tabler.io/icons/icon/arrow-ramp-right
+- arrow-ramp-right-2 | New concepts | https://tabler.io/icons/icon/arrow-ramp-right-2
+- arrow-ramp-right-3 | New concepts | https://tabler.io/icons/icon/arrow-ramp-right-3
+- arrow-rotary-first-left | New concepts | https://tabler.io/icons/icon/arrow-rotary-first-left
+- arrow-rotary-first-right | New concepts | https://tabler.io/icons/icon/arrow-rotary-first-right
+- arrow-rotary-last-left | New concepts | https://tabler.io/icons/icon/arrow-rotary-last-left
+- arrow-rotary-last-right | New concepts | https://tabler.io/icons/icon/arrow-rotary-last-right
+- arrow-rotary-left | New concepts | https://tabler.io/icons/icon/arrow-rotary-left
+- arrow-rotary-right | New concepts | https://tabler.io/icons/icon/arrow-rotary-right
+- arrow-rotary-straight | New concepts | https://tabler.io/icons/icon/arrow-rotary-straight
+- arrow-roundabout-left | New concepts | https://tabler.io/icons/icon/arrow-roundabout-left
+- arrow-roundabout-right | New concepts | https://tabler.io/icons/icon/arrow-roundabout-right
+- arrow-wave-left-down | New concepts | https://tabler.io/icons/icon/arrow-wave-left-down
+- arrow-wave-left-up | New concepts | https://tabler.io/icons/icon/arrow-wave-left-up
+- arrow-wave-right-down | New concepts | https://tabler.io/icons/icon/arrow-wave-right-down
+- arrow-wave-right-up | New concepts | https://tabler.io/icons/icon/arrow-wave-right-up
+- arrow-zig-zag | New concepts | https://tabler.io/icons/icon/arrow-zig-zag
+- arrows-cross | New concepts | https://tabler.io/icons/icon/arrows-cross
+- arrows-diff | New concepts | https://tabler.io/icons/icon/arrows-diff
+- fold | New concepts | https://tabler.io/icons/icon/fold
+- fold-down | New concepts | https://tabler.io/icons/icon/fold-down
+- fold-up | New concepts | https://tabler.io/icons/icon/fold-up
+- ripple-down | New concepts | https://tabler.io/icons/icon/ripple-down
+- ripple-up | New concepts | https://tabler.io/icons/icon/ripple-up
+- s-turn-down | New concepts | https://tabler.io/icons/icon/s-turn-down
+- s-turn-left | New concepts | https://tabler.io/icons/icon/s-turn-left
+- s-turn-right | New concepts | https://tabler.io/icons/icon/s-turn-right
+- s-turn-up | New concepts | https://tabler.io/icons/icon/s-turn-up
+- step-into | New concepts | https://tabler.io/icons/icon/step-into
+- step-out | New concepts | https://tabler.io/icons/icon/step-out
+- swipe-down | New concepts | https://tabler.io/icons/icon/swipe-down
+- swipe-left | New concepts | https://tabler.io/icons/icon/swipe-left
+- swipe-right | New concepts | https://tabler.io/icons/icon/swipe-right
+- swipe-up | New concepts | https://tabler.io/icons/icon/swipe-up
+- switch | New concepts | https://tabler.io/icons/icon/switch
+- switch-2 | New concepts | https://tabler.io/icons/icon/switch-2
+- switch-3 | New concepts | https://tabler.io/icons/icon/switch-3
+
+Badges (10)
+------
+- badge-2k | New concepts | https://tabler.io/icons/icon/badge-2k | Related only: badge
+- badge-3d | New concepts | https://tabler.io/icons/icon/badge-3d | Related only: badge
+- badge-3k | New concepts | https://tabler.io/icons/icon/badge-3k | Related only: badge
+- badge-4k | New concepts | https://tabler.io/icons/icon/badge-4k | Related only: badge
+- badge-5k | New concepts | https://tabler.io/icons/icon/badge-5k | Related only: badge
+- badge-8k | New concepts | https://tabler.io/icons/icon/badge-8k | Related only: badge
+- badge-sd | New concepts | https://tabler.io/icons/icon/badge-sd | Related only: badge
+- badge-tm | New concepts | https://tabler.io/icons/icon/badge-tm | Related only: badge
+- badge-vo | New concepts | https://tabler.io/icons/icon/badge-vo | Related only: badge
+- military-rank | New concepts | https://tabler.io/icons/icon/military-rank
+
+Buildings (14)
+---------
+- building-airport | New concepts | https://tabler.io/icons/icon/building-airport | Related only: building
+- building-arch | New concepts | https://tabler.io/icons/icon/building-arch | Related only: building
+- building-burj-al-arab | New concepts | https://tabler.io/icons/icon/building-burj-al-arab | Related only: building
+- building-circus | New concepts | https://tabler.io/icons/icon/building-circus | Related only: building
+- building-eiffel-tower | New concepts | https://tabler.io/icons/icon/building-eiffel-tower | Related only: building
+- building-stadium | New concepts | https://tabler.io/icons/icon/building-stadium | Related only: building
+- chalkboard-teacher | New concepts | https://tabler.io/icons/icon/chalkboard-teacher | Related only: presentation
+- door-hanger | New concepts | https://tabler.io/icons/icon/door-hanger | Related only: door-closed
+- home-eco | New concepts | https://tabler.io/icons/icon/home-eco | Related only: home
+- home-hand | New concepts | https://tabler.io/icons/icon/home-hand | Related only: home
+- home-infinity | New concepts | https://tabler.io/icons/icon/home-infinity | Related only: home
+- home-link | New concepts | https://tabler.io/icons/icon/home-link | Related only: home
+- home-move | New concepts | https://tabler.io/icons/icon/home-move | Related only: home
+- home-ribbon | New concepts | https://tabler.io/icons/icon/home-ribbon | Related only: home
+
+Charts (11)
+------
+- chart-arrows | New concepts | https://tabler.io/icons/icon/chart-arrows
+- chart-arrows-vertical | New concepts | https://tabler.io/icons/icon/chart-arrows-vertical
+- chart-bubble | New concepts | https://tabler.io/icons/icon/chart-bubble
+- chart-circles | New concepts | https://tabler.io/icons/icon/chart-circles
+- chart-cohort | New concepts | https://tabler.io/icons/icon/chart-cohort
+- chart-covariate | New concepts | https://tabler.io/icons/icon/chart-covariate
+- chart-funnel | New concepts | https://tabler.io/icons/icon/chart-funnel
+- chart-infographic | New concepts | https://tabler.io/icons/icon/chart-infographic
+- chart-ppf | New concepts | https://tabler.io/icons/icon/chart-ppf
+- chart-scatter-3d | New concepts | https://tabler.io/icons/icon/chart-scatter-3d | Related only: chart-scatter
+- chart-treemap | New concepts | https://tabler.io/icons/icon/chart-treemap
+
+Communication (5)
+-------------
+- email-stamp | New concepts | https://tabler.io/icons/icon/email-stamp
+- message-circle-user | New concepts | https://tabler.io/icons/icon/message-circle-user | Related only: message-circle
+- message-language | New concepts | https://tabler.io/icons/icon/message-language | Related only: message-square
+- message-user | New concepts | https://tabler.io/icons/icon/message-user | Related only: message-square
+- phone-done | New concepts | https://tabler.io/icons/icon/phone-done | Related only: phone
+
+Computers (31)
+---------
+- cloud-data-connection | New concepts | https://tabler.io/icons/icon/cloud-data-connection | Related only: cloud
+- error-404 | New concepts | https://tabler.io/icons/icon/error-404
+- error-404-off | New concepts | https://tabler.io/icons/icon/error-404-off
+- http-connect | New concepts | https://tabler.io/icons/icon/http-connect
+- http-connect-off | New concepts | https://tabler.io/icons/icon/http-connect-off
+- http-delete | New concepts | https://tabler.io/icons/icon/http-delete
+- http-delete-off | New concepts | https://tabler.io/icons/icon/http-delete-off
+- http-get | New concepts | https://tabler.io/icons/icon/http-get
+- http-get-off | New concepts | https://tabler.io/icons/icon/http-get-off
+- http-head | New concepts | https://tabler.io/icons/icon/http-head
+- http-head-off | New concepts | https://tabler.io/icons/icon/http-head-off
+- http-options | New concepts | https://tabler.io/icons/icon/http-options
+- http-options-off | New concepts | https://tabler.io/icons/icon/http-options-off
+- http-patch | New concepts | https://tabler.io/icons/icon/http-patch
+- http-patch-off | New concepts | https://tabler.io/icons/icon/http-patch-off
+- http-post | New concepts | https://tabler.io/icons/icon/http-post
+- http-post-off | New concepts | https://tabler.io/icons/icon/http-post-off
+- http-put | New concepts | https://tabler.io/icons/icon/http-put
+- http-put-off | New concepts | https://tabler.io/icons/icon/http-put-off
+- http-que | New concepts | https://tabler.io/icons/icon/http-que
+- http-que-off | New concepts | https://tabler.io/icons/icon/http-que-off
+- http-trace | New concepts | https://tabler.io/icons/icon/http-trace
+- http-trace-off | New concepts | https://tabler.io/icons/icon/http-trace-off
+- load-balancer | New concepts | https://tabler.io/icons/icon/load-balancer
+- topology-bus | New concepts | https://tabler.io/icons/icon/topology-bus
+- topology-complex | New concepts | https://tabler.io/icons/icon/topology-complex
+- topology-full | New concepts | https://tabler.io/icons/icon/topology-full
+- topology-full-hierarchy | New concepts | https://tabler.io/icons/icon/topology-full-hierarchy
+- topology-star-ring | New concepts | https://tabler.io/icons/icon/topology-star-ring | Related only: graph-star
+- topology-star-ring-2 | New concepts | https://tabler.io/icons/icon/topology-star-ring-2 | Related only: graph-star
+- topology-star-ring-3 | New concepts | https://tabler.io/icons/icon/topology-star-ring-3 | Related only: graph-star
+
+Currencies (47)
+----------
+- currency-afghani | New concepts | https://tabler.io/icons/icon/currency-afghani | Related only: currency
+- currency-bahraini | New concepts | https://tabler.io/icons/icon/currency-bahraini | Related only: currency
+- currency-baht | New concepts | https://tabler.io/icons/icon/currency-baht | Related only: currency
+- currency-dinar | New concepts | https://tabler.io/icons/icon/currency-dinar | Related only: currency
+- currency-dogecoin | New concepts | https://tabler.io/icons/icon/currency-dogecoin | Related only: currency
+- currency-dollar-australian | New concepts | https://tabler.io/icons/icon/currency-dollar-australian | Related only: dollar-sign
+- currency-dollar-brunei | New concepts | https://tabler.io/icons/icon/currency-dollar-brunei | Related only: dollar-sign
+- currency-dollar-canadian | New concepts | https://tabler.io/icons/icon/currency-dollar-canadian | Related only: dollar-sign
+- currency-dollar-guyanese | New concepts | https://tabler.io/icons/icon/currency-dollar-guyanese | Related only: dollar-sign
+- currency-dollar-singapore | New concepts | https://tabler.io/icons/icon/currency-dollar-singapore | Related only: dollar-sign
+- currency-dollar-zimbabwean | New concepts | https://tabler.io/icons/icon/currency-dollar-zimbabwean | Related only: dollar-sign
+- currency-dong | New concepts | https://tabler.io/icons/icon/currency-dong | Related only: currency
+- currency-ethereum | New concepts | https://tabler.io/icons/icon/currency-ethereum | Related only: currency
+- currency-florin | New concepts | https://tabler.io/icons/icon/currency-florin | Related only: currency
+- currency-forint | New concepts | https://tabler.io/icons/icon/currency-forint | Related only: currency
+- currency-guarani | New concepts | https://tabler.io/icons/icon/currency-guarani | Related only: currency
+- currency-hryvnia | New concepts | https://tabler.io/icons/icon/currency-hryvnia | Related only: currency
+- currency-husd | New concepts | https://tabler.io/icons/icon/currency-husd | Related only: currency
+- currency-iranian-rial | New concepts | https://tabler.io/icons/icon/currency-iranian-rial | Related only: currency
+- currency-kip | New concepts | https://tabler.io/icons/icon/currency-kip | Related only: currency
+- currency-krone-czech | New concepts | https://tabler.io/icons/icon/currency-krone-czech | Related only: currency
+- currency-krone-danish | New concepts | https://tabler.io/icons/icon/currency-krone-danish | Related only: currency
+- currency-krone-swedish | New concepts | https://tabler.io/icons/icon/currency-krone-swedish | Related only: currency
+- currency-leu | New concepts | https://tabler.io/icons/icon/currency-leu | Related only: currency
+- currency-litecoin | New concepts | https://tabler.io/icons/icon/currency-litecoin | Related only: currency
+- currency-lyd | New concepts | https://tabler.io/icons/icon/currency-lyd | Related only: currency
+- currency-monero | New concepts | https://tabler.io/icons/icon/currency-monero | Related only: currency
+- currency-nano | New concepts | https://tabler.io/icons/icon/currency-nano | Related only: currency
+- currency-paanga | New concepts | https://tabler.io/icons/icon/currency-paanga | Related only: currency
+- currency-quetzal | New concepts | https://tabler.io/icons/icon/currency-quetzal | Related only: currency
+- currency-real | New concepts | https://tabler.io/icons/icon/currency-real | Related only: currency
+- currency-ripple | New concepts | https://tabler.io/icons/icon/currency-ripple | Related only: currency
+- currency-rufiyaa | New concepts | https://tabler.io/icons/icon/currency-rufiyaa | Related only: currency
+- currency-shekel | New concepts | https://tabler.io/icons/icon/currency-shekel | Related only: currency
+- currency-solana | New concepts | https://tabler.io/icons/icon/currency-solana | Related only: currency
+- currency-som | New concepts | https://tabler.io/icons/icon/currency-som | Related only: currency
+- currency-tether | New concepts | https://tabler.io/icons/icon/currency-tether | Related only: currency
+- currency-tugrik | New concepts | https://tabler.io/icons/icon/currency-tugrik | Related only: currency
+- currency-won | New concepts | https://tabler.io/icons/icon/currency-won | Related only: currency
+- currency-xrp | New concepts | https://tabler.io/icons/icon/currency-xrp | Related only: currency
+- currency-zcash | New concepts | https://tabler.io/icons/icon/currency-zcash | Related only: currency
+- currency-zloty | New concepts | https://tabler.io/icons/icon/currency-zloty | Related only: currency
+- taiwan-dollar | New concepts | https://tabler.io/icons/icon/taiwan-dollar
+- tax | New concepts | https://tabler.io/icons/icon/tax
+- tax-euro | New concepts | https://tabler.io/icons/icon/tax-euro
+- tax-pound | New concepts | https://tabler.io/icons/icon/tax-pound
+- transaction-bitcoin | New concepts | https://tabler.io/icons/icon/transaction-bitcoin
+
+Database (9)
+--------
+- column-remove | New concepts | https://tabler.io/icons/icon/column-remove
+- database-leak | New concepts | https://tabler.io/icons/icon/database-leak | Related only: database
+- relation-many-to-many | New concepts | https://tabler.io/icons/icon/relation-many-to-many
+- relation-one-to-many | New concepts | https://tabler.io/icons/icon/relation-one-to-many
+- relation-one-to-one | New concepts | https://tabler.io/icons/icon/relation-one-to-one
+- row-remove | New concepts | https://tabler.io/icons/icon/row-remove
+- schema | New concepts | https://tabler.io/icons/icon/schema
+- schema-off | New concepts | https://tabler.io/icons/icon/schema-off
+- table-shortcut | New concepts | https://tabler.io/icons/icon/table-shortcut | Related only: table
+
+Design (82)
+------
+- background | New concepts | https://tabler.io/icons/icon/background
+- barrier-block | New concepts | https://tabler.io/icons/icon/barrier-block
+- barrier-block-off | New concepts | https://tabler.io/icons/icon/barrier-block-off
+- blade | New concepts | https://tabler.io/icons/icon/blade
+- blur | New concepts | https://tabler.io/icons/icon/blur
+- blur-off | New concepts | https://tabler.io/icons/icon/blur-off
+- bong | New concepts | https://tabler.io/icons/icon/bong
+- bong-off | New concepts | https://tabler.io/icons/icon/bong-off
+- boom | New concepts | https://tabler.io/icons/icon/boom
+- border-none | New concepts | https://tabler.io/icons/icon/border-none
+- border-sides | New concepts | https://tabler.io/icons/icon/border-sides
+- box-align-bottom-left | New concepts | https://tabler.io/icons/icon/box-align-bottom-left | Related only: square-padding-bottom
+- box-align-bottom-right | New concepts | https://tabler.io/icons/icon/box-align-bottom-right | Related only: square-padding-bottom
+- box-align-top-left | New concepts | https://tabler.io/icons/icon/box-align-top-left | Related only: square-padding-top
+- box-align-top-right | New concepts | https://tabler.io/icons/icon/box-align-top-right | Related only: square-padding-top
+- candle | New concepts | https://tabler.io/icons/icon/candle
+- cell | New concepts | https://tabler.io/icons/icon/cell
+- chisel | New concepts | https://tabler.io/icons/icon/chisel
+- christmas-ball | New concepts | https://tabler.io/icons/icon/christmas-ball
+- cookie-man | New concepts | https://tabler.io/icons/icon/cookie-man | Related only: cookie
+- crop-1-1 | New concepts | https://tabler.io/icons/icon/crop-1-1 | Related only: crop
+- crop-16-9 | New concepts | https://tabler.io/icons/icon/crop-16-9 | Related only: crop
+- crop-3-2 | New concepts | https://tabler.io/icons/icon/crop-3-2 | Related only: crop
+- crop-5-4 | New concepts | https://tabler.io/icons/icon/crop-5-4 | Related only: crop
+- crop-7-5 | New concepts | https://tabler.io/icons/icon/crop-7-5 | Related only: crop
+- crop-landscape | New concepts | https://tabler.io/icons/icon/crop-landscape | Related only: crop
+- crop-portrait | New concepts | https://tabler.io/icons/icon/crop-portrait | Related only: crop
+- decagram | New concepts | https://tabler.io/icons/icon/decagram
+- edit-bulk | New concepts | https://tabler.io/icons/icon/edit-bulk | Related only: edit
+- favicon | New concepts | https://tabler.io/icons/icon/favicon
+- freeze-column | New concepts | https://tabler.io/icons/icon/freeze-column
+- freeze-row | New concepts | https://tabler.io/icons/icon/freeze-row
+- freeze-row-column | New concepts | https://tabler.io/icons/icon/freeze-row-column
+- gradienter | New concepts | https://tabler.io/icons/icon/gradienter
+- grain | New concepts | https://tabler.io/icons/icon/grain
+- grid-4x4 | New concepts | https://tabler.io/icons/icon/grid-4x4 | Related only: grid-3x3
+- grid-goldenratio | New concepts | https://tabler.io/icons/icon/grid-goldenratio | Related only: grid-3x3
+- guitar-pick | New concepts | https://tabler.io/icons/icon/guitar-pick | Related only: guitar
+- icosahedron | New concepts | https://tabler.io/icons/icon/icosahedron
+- inner-shadow-bottom | New concepts | https://tabler.io/icons/icon/inner-shadow-bottom
+- inner-shadow-bottom-left | New concepts | https://tabler.io/icons/icon/inner-shadow-bottom-left
+- inner-shadow-bottom-right | New concepts | https://tabler.io/icons/icon/inner-shadow-bottom-right
+- inner-shadow-left | New concepts | https://tabler.io/icons/icon/inner-shadow-left
+- inner-shadow-right | New concepts | https://tabler.io/icons/icon/inner-shadow-right
+- inner-shadow-top | New concepts | https://tabler.io/icons/icon/inner-shadow-top
+- inner-shadow-top-left | New concepts | https://tabler.io/icons/icon/inner-shadow-top-left
+- inner-shadow-top-right | New concepts | https://tabler.io/icons/icon/inner-shadow-top-right
+- ladle | New concepts | https://tabler.io/icons/icon/ladle
+- laurel-wreath | New concepts | https://tabler.io/icons/icon/laurel-wreath
+- laurel-wreath-1 | New concepts | https://tabler.io/icons/icon/laurel-wreath-1
+- laurel-wreath-2 | New concepts | https://tabler.io/icons/icon/laurel-wreath-2
+- laurel-wreath-3 | New concepts | https://tabler.io/icons/icon/laurel-wreath-3
+- layers-linked | New concepts | https://tabler.io/icons/icon/layers-linked | Related only: layers
+- magnetic | New concepts | https://tabler.io/icons/icon/magnetic
+- mask | New concepts | https://tabler.io/icons/icon/mask
+- mask-off | New concepts | https://tabler.io/icons/icon/mask-off
+- mesh | New concepts | https://tabler.io/icons/icon/mesh
+- mickey | New concepts | https://tabler.io/icons/icon/mickey
+- needle | New concepts | https://tabler.io/icons/icon/needle
+- needle-thread | New concepts | https://tabler.io/icons/icon/needle-thread
+- noise-reduction | New concepts | https://tabler.io/icons/icon/noise-reduction
+- pentagram | New concepts | https://tabler.io/icons/icon/pentagram
+- prong | New concepts | https://tabler.io/icons/icon/prong
+- radius-bottom-left | New concepts | https://tabler.io/icons/icon/radius-bottom-left | Related only: radius
+- radius-bottom-right | New concepts | https://tabler.io/icons/icon/radius-bottom-right | Related only: radius
+- radius-top-left | New concepts | https://tabler.io/icons/icon/radius-top-left | Related only: radius
+- radius-top-right | New concepts | https://tabler.io/icons/icon/radius-top-right | Related only: radius
+- shovel-pitchforks | New concepts | https://tabler.io/icons/icon/shovel-pitchforks | Related only: shovel
+- skew-x | New concepts | https://tabler.io/icons/icon/skew-x
+- skew-y | New concepts | https://tabler.io/icons/icon/skew-y
+- sparkle-highlight | New concepts | https://tabler.io/icons/icon/sparkle-highlight | Related only: sparkle
+- square-half | New concepts | https://tabler.io/icons/icon/square-half | Related only: square
+- stack-pop | New concepts | https://tabler.io/icons/icon/stack-pop | Related only: layers
+- stack-push | New concepts | https://tabler.io/icons/icon/stack-push | Related only: layers
+- transform-point | New concepts | https://tabler.io/icons/icon/transform-point | Related only: scaling
+- transform-point-bottom-left | New concepts | https://tabler.io/icons/icon/transform-point-bottom-left | Related only: scaling
+- transform-point-bottom-right | New concepts | https://tabler.io/icons/icon/transform-point-bottom-right | Related only: scaling
+- transform-point-top-left | New concepts | https://tabler.io/icons/icon/transform-point-top-left | Related only: scaling
+- transform-point-top-right | New concepts | https://tabler.io/icons/icon/transform-point-top-right | Related only: scaling
+- trident | New concepts | https://tabler.io/icons/icon/trident
+- ux-circle | New concepts | https://tabler.io/icons/icon/ux-circle
+- vignette | New concepts | https://tabler.io/icons/icon/vignette
+
+Development (31)
+-----------
+- a-b | New concepts | https://tabler.io/icons/icon/a-b
+- ai-gateway | New concepts | https://tabler.io/icons/icon/ai-gateway | Related only: cpu-ai
+- api | New concepts | https://tabler.io/icons/icon/api
+- api-app | New concepts | https://tabler.io/icons/icon/api-app
+- api-app-off | New concepts | https://tabler.io/icons/icon/api-app-off
+- api-book | New concepts | https://tabler.io/icons/icon/api-book
+- api-off | New concepts | https://tabler.io/icons/icon/api-off
+- assembly | New concepts | https://tabler.io/icons/icon/assembly
+- assembly-off | New concepts | https://tabler.io/icons/icon/assembly-off
+- asset | New concepts | https://tabler.io/icons/icon/asset
+- auth-2fa | New concepts | https://tabler.io/icons/icon/auth-2fa
+- braces-if | New concepts | https://tabler.io/icons/icon/braces-if | Related only: braces
+- code-variable | New concepts | https://tabler.io/icons/icon/code-variable | Related only: code
+- firewall-check | New concepts | https://tabler.io/icons/icon/firewall-check
+- mcp | New concepts | https://tabler.io/icons/icon/mcp
+- microfrontends | New concepts | https://tabler.io/icons/icon/microfrontends
+- middleware | New concepts | https://tabler.io/icons/icon/middleware
+- package-export | New concepts | https://tabler.io/icons/icon/package-export | Related only: package
+- package-import | New concepts | https://tabler.io/icons/icon/package-import | Related only: package
+- queue-pop-in | New concepts | https://tabler.io/icons/icon/queue-pop-in
+- queue-pop-out | New concepts | https://tabler.io/icons/icon/queue-pop-out
+- scan-traces | New concepts | https://tabler.io/icons/icon/scan-traces | Related only: scan
+- sdk | New concepts | https://tabler.io/icons/icon/sdk
+- seo | New concepts | https://tabler.io/icons/icon/seo
+- serverless | New concepts | https://tabler.io/icons/icon/serverless
+- thinking-high | New concepts | https://tabler.io/icons/icon/thinking-high
+- thinking-low | New concepts | https://tabler.io/icons/icon/thinking-low
+- thinking-medium | New concepts | https://tabler.io/icons/icon/thinking-medium
+- timeline-event-text | New concepts | https://tabler.io/icons/icon/timeline-event-text | Related only: timeline
+- zero-config | New concepts | https://tabler.io/icons/icon/zero-config
+- zsh | New concepts | https://tabler.io/icons/icon/zsh
+
+Devices (39)
+-------
+- air-conditioning-disabled | New concepts | https://tabler.io/icons/icon/air-conditioning-disabled | Related only: air-vent
+- airpods-l | New concepts | https://tabler.io/icons/icon/airpods-l
+- airpods-r | New concepts | https://tabler.io/icons/icon/airpods-r
+- battery-eco | New concepts | https://tabler.io/icons/icon/battery-eco | Related only: battery
+- battery-vertical-eco | New concepts | https://tabler.io/icons/icon/battery-vertical-eco | Related only: battery
+- browser-maximize | New concepts | https://tabler.io/icons/icon/browser-maximize | Related only: app-window
+- cell-signal-off | New concepts | https://tabler.io/icons/icon/cell-signal-off
+- device-3d-camera | New concepts | https://tabler.io/icons/icon/device-3d-camera
+- device-3d-lens | New concepts | https://tabler.io/icons/icon/device-3d-lens
+- device-airpods-case | New concepts | https://tabler.io/icons/icon/device-airpods-case | Related only: earbuds
+- device-mobile-message | New concepts | https://tabler.io/icons/icon/device-mobile-message | Related only: smartphone
+- device-remote | New concepts | https://tabler.io/icons/icon/device-remote
+- device-unknown | New concepts | https://tabler.io/icons/icon/device-unknown
+- device-vision-pro-wifi | New concepts | https://tabler.io/icons/icon/device-vision-pro-wifi | Related only: rectangle-goggles
+- dual-screen | New concepts | https://tabler.io/icons/icon/dual-screen
+- earphone-bluetooth | New concepts | https://tabler.io/icons/icon/earphone-bluetooth
+- keyboard-hide | New concepts | https://tabler.io/icons/icon/keyboard-hide | Related only: keyboard
+- keyboard-show | New concepts | https://tabler.io/icons/icon/keyboard-show | Related only: keyboard
+- lawn-mower | New concepts | https://tabler.io/icons/icon/lawn-mower
+- playstation-circle | New concepts | https://tabler.io/icons/icon/playstation-circle
+- playstation-square | New concepts | https://tabler.io/icons/icon/playstation-square
+- playstation-triangle | New concepts | https://tabler.io/icons/icon/playstation-triangle
+- playstation-x | New concepts | https://tabler.io/icons/icon/playstation-x
+- remote-control | New concepts | https://tabler.io/icons/icon/remote-control
+- signal-2g | New concepts | https://tabler.io/icons/icon/signal-2g | Related only: signal
+- signal-3g | New concepts | https://tabler.io/icons/icon/signal-3g | Related only: signal
+- signal-4g | New concepts | https://tabler.io/icons/icon/signal-4g | Related only: signal
+- signal-5g | New concepts | https://tabler.io/icons/icon/signal-5g | Related only: signal
+- signal-6g | New concepts | https://tabler.io/icons/icon/signal-6g | Related only: signal
+- signal-e | New concepts | https://tabler.io/icons/icon/signal-e | Related only: signal
+- signal-g | New concepts | https://tabler.io/icons/icon/signal-g | Related only: signal
+- signal-h | New concepts | https://tabler.io/icons/icon/signal-h | Related only: signal
+- signal-lte | New concepts | https://tabler.io/icons/icon/signal-lte | Related only: signal
+- viewport-narrow | New concepts | https://tabler.io/icons/icon/viewport-narrow
+- viewport-wide | New concepts | https://tabler.io/icons/icon/viewport-wide
+- xbox-a | New concepts | https://tabler.io/icons/icon/xbox-a
+- xbox-b | New concepts | https://tabler.io/icons/icon/xbox-b
+- xbox-x | New concepts | https://tabler.io/icons/icon/xbox-x
+- xbox-y | New concepts | https://tabler.io/icons/icon/xbox-y
+
+Document (50)
+--------
+- clipboard-data | New concepts | https://tabler.io/icons/icon/clipboard-data | Related only: clipboard
+- clipboard-smile | New concepts | https://tabler.io/icons/icon/clipboard-smile | Related only: clipboard
+- contract | New concepts | https://tabler.io/icons/icon/contract
+- file-barcode | New concepts | https://tabler.io/icons/icon/file-barcode | Related only: file
+- file-dislike | New concepts | https://tabler.io/icons/icon/file-dislike | Related only: file
+- file-dots | New concepts | https://tabler.io/icons/icon/file-dots | Related only: file
+- file-euro | New concepts | https://tabler.io/icons/icon/file-euro | Related only: file
+- file-function | New concepts | https://tabler.io/icons/icon/file-function | Related only: file
+- file-infinity | New concepts | https://tabler.io/icons/icon/file-infinity | Related only: file
+- file-info | New concepts | https://tabler.io/icons/icon/file-info | Related only: file
+- file-isr | New concepts | https://tabler.io/icons/icon/file-isr | Related only: file
+- file-lambda | New concepts | https://tabler.io/icons/icon/file-lambda | Related only: file
+- file-neutral | New concepts | https://tabler.io/icons/icon/file-neutral | Related only: file
+- file-orientation | New concepts | https://tabler.io/icons/icon/file-orientation | Related only: file
+- file-percent | New concepts | https://tabler.io/icons/icon/file-percent | Related only: file
+- file-phone | New concepts | https://tabler.io/icons/icon/file-phone | Related only: file
+- file-power | New concepts | https://tabler.io/icons/icon/file-power | Related only: file
+- file-rss | New concepts | https://tabler.io/icons/icon/file-rss | Related only: file
+- file-sad | New concepts | https://tabler.io/icons/icon/file-sad | Related only: file
+- file-scissors | New concepts | https://tabler.io/icons/icon/file-scissors | Related only: file
+- file-smile | New concepts | https://tabler.io/icons/icon/file-smile | Related only: file
+- file-type-bmp | New concepts | https://tabler.io/icons/icon/file-type-bmp | Related only: file-type
+- file-type-css | New concepts | https://tabler.io/icons/icon/file-type-css | Related only: file-type
+- file-type-csv | New concepts | https://tabler.io/icons/icon/file-type-csv | Related only: file-type
+- file-type-doc | New concepts | https://tabler.io/icons/icon/file-type-doc | Related only: file-type
+- file-type-docx | New concepts | https://tabler.io/icons/icon/file-type-docx | Related only: file-type
+- file-type-html | New concepts | https://tabler.io/icons/icon/file-type-html | Related only: file-type
+- file-type-jpg | New concepts | https://tabler.io/icons/icon/file-type-jpg | Related only: file-type
+- file-type-js | New concepts | https://tabler.io/icons/icon/file-type-js | Related only: file-type
+- file-type-jsx | New concepts | https://tabler.io/icons/icon/file-type-jsx | Related only: file-type
+- file-type-pdf | New concepts | https://tabler.io/icons/icon/file-type-pdf | Related only: file-type
+- file-type-php | New concepts | https://tabler.io/icons/icon/file-type-php | Related only: file-type
+- file-type-png | New concepts | https://tabler.io/icons/icon/file-type-png | Related only: file-type
+- file-type-ppt | New concepts | https://tabler.io/icons/icon/file-type-ppt | Related only: file-type
+- file-type-rs | New concepts | https://tabler.io/icons/icon/file-type-rs | Related only: file-type
+- file-type-sql | New concepts | https://tabler.io/icons/icon/file-type-sql | Related only: file-type
+- file-type-svg | New concepts | https://tabler.io/icons/icon/file-type-svg | Related only: file-type
+- file-type-ts | New concepts | https://tabler.io/icons/icon/file-type-ts | Related only: file-type
+- file-type-tsx | New concepts | https://tabler.io/icons/icon/file-type-tsx | Related only: file-type
+- file-type-txt | New concepts | https://tabler.io/icons/icon/file-type-txt | Related only: file-type
+- file-type-vue | New concepts | https://tabler.io/icons/icon/file-type-vue | Related only: file-type
+- file-type-xls | New concepts | https://tabler.io/icons/icon/file-type-xls | Related only: file-type
+- file-type-xml | New concepts | https://tabler.io/icons/icon/file-type-xml | Related only: file-type
+- file-type-zip | New concepts | https://tabler.io/icons/icon/file-type-zip | Related only: file-type
+- file-vector | New concepts | https://tabler.io/icons/icon/file-vector | Related only: file
+- page-break | New concepts | https://tabler.io/icons/icon/page-break
+- receipt-refund | New concepts | https://tabler.io/icons/icon/receipt-refund | Related only: receipt
+- receipt-tax | New concepts | https://tabler.io/icons/icon/receipt-tax | Related only: receipt
+- report-medical | New concepts | https://tabler.io/icons/icon/report-medical | Related only: file-chart-column
+- report-money | New concepts | https://tabler.io/icons/icon/report-money | Related only: file-chart-column
+
+E-commerce (22)
+----------
+- businessplan | New concepts | https://tabler.io/icons/icon/businessplan
+- cash-banknote-move | New concepts | https://tabler.io/icons/icon/cash-banknote-move | Related only: banknote
+- cash-banknote-move-back | New concepts | https://tabler.io/icons/icon/cash-banknote-move-back | Related only: banknote
+- cash-move | New concepts | https://tabler.io/icons/icon/cash-move | Related only: banknote
+- cash-move-back | New concepts | https://tabler.io/icons/icon/cash-move-back | Related only: banknote
+- cash-register | New concepts | https://tabler.io/icons/icon/cash-register | Related only: banknote
+- coin-monero | New concepts | https://tabler.io/icons/icon/coin-monero | Related only: coins
+- credit-card-refund | New concepts | https://tabler.io/icons/icon/credit-card-refund | Related only: credit-card
+- e-passport | New concepts | https://tabler.io/icons/icon/e-passport
+- flip-flops | New concepts | https://tabler.io/icons/icon/flip-flops
+- moneybag-move | New concepts | https://tabler.io/icons/icon/moneybag-move | Related only: banknote
+- moneybag-move-back | New concepts | https://tabler.io/icons/icon/moneybag-move-back | Related only: banknote
+- receipt-yuan | New concepts | https://tabler.io/icons/icon/receipt-yuan | Related only: receipt
+- shopping-cart-copy | New concepts | https://tabler.io/icons/icon/shopping-cart-copy | Related only: shopping-cart
+- tag-starred | New concepts | https://tabler.io/icons/icon/tag-starred | Related only: tag
+- tags-chevron-left | New concepts | https://tabler.io/icons/icon/tags-chevron-left | Related only: tags
+- tags-chevron-right | New concepts | https://tabler.io/icons/icon/tags-chevron-right | Related only: tags
+- tip-jar | New concepts | https://tabler.io/icons/icon/tip-jar
+- tip-jar-euro | New concepts | https://tabler.io/icons/icon/tip-jar-euro
+- tip-jar-pound | New concepts | https://tabler.io/icons/icon/tip-jar-pound
+- transaction-yuan | New concepts | https://tabler.io/icons/icon/transaction-yuan
+- truck-return | New concepts | https://tabler.io/icons/icon/truck-return | Related only: truck
+
+Electrical (19)
+----------
+- circuit-ammeter | New concepts | https://tabler.io/icons/icon/circuit-ammeter
+- circuit-battery | New concepts | https://tabler.io/icons/icon/circuit-battery
+- circuit-bulb | New concepts | https://tabler.io/icons/icon/circuit-bulb
+- circuit-capacitor | New concepts | https://tabler.io/icons/icon/circuit-capacitor
+- circuit-capacitor-polarized | New concepts | https://tabler.io/icons/icon/circuit-capacitor-polarized
+- circuit-cell | New concepts | https://tabler.io/icons/icon/circuit-cell
+- circuit-cell-plus | New concepts | https://tabler.io/icons/icon/circuit-cell-plus
+- circuit-changeover | New concepts | https://tabler.io/icons/icon/circuit-changeover
+- circuit-diode | New concepts | https://tabler.io/icons/icon/circuit-diode
+- circuit-diode-zener | New concepts | https://tabler.io/icons/icon/circuit-diode-zener
+- circuit-ground | New concepts | https://tabler.io/icons/icon/circuit-ground
+- circuit-ground-digital | New concepts | https://tabler.io/icons/icon/circuit-ground-digital
+- circuit-inductor | New concepts | https://tabler.io/icons/icon/circuit-inductor
+- circuit-motor | New concepts | https://tabler.io/icons/icon/circuit-motor
+- circuit-pushbutton | New concepts | https://tabler.io/icons/icon/circuit-pushbutton
+- circuit-resistor-iec | New concepts | https://tabler.io/icons/icon/circuit-resistor-iec | Related only: circuit-resistor
+- circuit-switch-closed | New concepts | https://tabler.io/icons/icon/circuit-switch-closed
+- circuit-switch-open | New concepts | https://tabler.io/icons/icon/circuit-switch-open
+- circuit-voltmeter | New concepts | https://tabler.io/icons/icon/circuit-voltmeter
+
+Extensions (11)
+----------
+- bmp | New concepts | https://tabler.io/icons/icon/bmp
+- csv | New concepts | https://tabler.io/icons/icon/csv
+- gif | New concepts | https://tabler.io/icons/icon/gif
+- html | New concepts | https://tabler.io/icons/icon/html
+- jpg | New concepts | https://tabler.io/icons/icon/jpg
+- json | New concepts | https://tabler.io/icons/icon/json
+- pdf | New concepts | https://tabler.io/icons/icon/pdf
+- png | New concepts | https://tabler.io/icons/icon/png
+- sql | New concepts | https://tabler.io/icons/icon/sql
+- svg | New concepts | https://tabler.io/icons/icon/svg
+- toml | New concepts | https://tabler.io/icons/icon/toml
+
+Food (14)
+----
+- baguette | New concepts | https://tabler.io/icons/icon/baguette
+- carambola | New concepts | https://tabler.io/icons/icon/carambola
+- cooker | New concepts | https://tabler.io/icons/icon/cooker
+- dog-bowl | New concepts | https://tabler.io/icons/icon/dog-bowl | Related only: dog
+- dumpling | New concepts | https://tabler.io/icons/icon/dumpling
+- egg-cracked | New concepts | https://tabler.io/icons/icon/egg-cracked | Related only: egg
+- grill-fork | New concepts | https://tabler.io/icons/icon/grill-fork | Related only: barbecue
+- grill-spatula | New concepts | https://tabler.io/icons/icon/grill-spatula | Related only: barbecue
+- michelin-bib-gourmand | New concepts | https://tabler.io/icons/icon/michelin-bib-gourmand
+- michelin-star | New concepts | https://tabler.io/icons/icon/michelin-star
+- michelin-star-green | New concepts | https://tabler.io/icons/icon/michelin-star-green
+- mushroom | New concepts | https://tabler.io/icons/icon/mushroom
+- mushroom-off | New concepts | https://tabler.io/icons/icon/mushroom-off
+- salt | New concepts | https://tabler.io/icons/icon/salt
+
+Games (19)
+-----
+- fidget-spinner | New concepts | https://tabler.io/icons/icon/fidget-spinner
+- go-game | New concepts | https://tabler.io/icons/icon/go-game
+- horse-toy | New concepts | https://tabler.io/icons/icon/horse-toy | Related only: horse-head
+- joker | New concepts | https://tabler.io/icons/icon/joker
+- play-card-1 | New concepts | https://tabler.io/icons/icon/play-card-1 | Related only: playing-card
+- play-card-10 | New concepts | https://tabler.io/icons/icon/play-card-10 | Related only: playing-card
+- play-card-4 | New concepts | https://tabler.io/icons/icon/play-card-4 | Related only: playing-card
+- play-card-5 | New concepts | https://tabler.io/icons/icon/play-card-5 | Related only: playing-card
+- play-card-6 | New concepts | https://tabler.io/icons/icon/play-card-6 | Related only: playing-card
+- play-card-7 | New concepts | https://tabler.io/icons/icon/play-card-7 | Related only: playing-card
+- play-card-8 | New concepts | https://tabler.io/icons/icon/play-card-8 | Related only: playing-card
+- play-card-9 | New concepts | https://tabler.io/icons/icon/play-card-9 | Related only: playing-card
+- play-card-a | New concepts | https://tabler.io/icons/icon/play-card-a | Related only: playing-card
+- play-card-j | New concepts | https://tabler.io/icons/icon/play-card-j | Related only: playing-card
+- play-card-k | New concepts | https://tabler.io/icons/icon/play-card-k | Related only: playing-card
+- play-card-q | New concepts | https://tabler.io/icons/icon/play-card-q | Related only: playing-card
+- poker-chip | New concepts | https://tabler.io/icons/icon/poker-chip
+- pumpkin-scary | New concepts | https://tabler.io/icons/icon/pumpkin-scary | Related only: pumpkin
+- roulette | New concepts | https://tabler.io/icons/icon/roulette
+
+Gender (14)
+------
+- gender-agender | New concepts | https://tabler.io/icons/icon/gender-agender
+- gender-androgyne | New concepts | https://tabler.io/icons/icon/gender-androgyne
+- gender-demiboy | New concepts | https://tabler.io/icons/icon/gender-demiboy
+- gender-demigirl | New concepts | https://tabler.io/icons/icon/gender-demigirl
+- gender-epicene | New concepts | https://tabler.io/icons/icon/gender-epicene
+- gender-femme | New concepts | https://tabler.io/icons/icon/gender-femme
+- gender-genderfluid | New concepts | https://tabler.io/icons/icon/gender-genderfluid
+- gender-genderless | New concepts | https://tabler.io/icons/icon/gender-genderless
+- gender-genderqueer | New concepts | https://tabler.io/icons/icon/gender-genderqueer
+- gender-hermaphrodite | New concepts | https://tabler.io/icons/icon/gender-hermaphrodite
+- gender-intergender | New concepts | https://tabler.io/icons/icon/gender-intergender
+- gender-neutrois | New concepts | https://tabler.io/icons/icon/gender-neutrois
+- gender-third | New concepts | https://tabler.io/icons/icon/gender-third
+- gender-travesti | New concepts | https://tabler.io/icons/icon/gender-travesti
+
+Gestures (7)
+--------
+- hand-finger-left | New concepts | https://tabler.io/icons/icon/hand-finger-left | Related only: pointer
+- hand-finger-right | New concepts | https://tabler.io/icons/icon/hand-finger-right | Related only: pointer
+- hand-little-finger | New concepts | https://tabler.io/icons/icon/hand-little-finger | Related only: hand
+- hand-middle-finger | New concepts | https://tabler.io/icons/icon/hand-middle-finger | Related only: hand
+- hand-ring-finger | New concepts | https://tabler.io/icons/icon/hand-ring-finger | Related only: hand
+- hand-three-fingers | New concepts | https://tabler.io/icons/icon/hand-three-fingers | Related only: hand
+- hand-two-fingers | New concepts | https://tabler.io/icons/icon/hand-two-fingers | Related only: hand
+
+Health (19)
+------
+- braille | New concepts | https://tabler.io/icons/icon/braille
+- crutches | New concepts | https://tabler.io/icons/icon/crutches
+- crutches-off | New concepts | https://tabler.io/icons/icon/crutches-off
+- dental | New concepts | https://tabler.io/icons/icon/dental
+- dental-broken | New concepts | https://tabler.io/icons/icon/dental-broken
+- dental-off | New concepts | https://tabler.io/icons/icon/dental-off
+- eye-dotted | New concepts | https://tabler.io/icons/icon/eye-dotted | Related only: eye
+- eye-table | New concepts | https://tabler.io/icons/icon/eye-table | Related only: eye
+- face-mask | New concepts | https://tabler.io/icons/icon/face-mask
+- face-mask-off | New concepts | https://tabler.io/icons/icon/face-mask-off
+- fall | New concepts | https://tabler.io/icons/icon/fall
+- first-aid-kit | New concepts | https://tabler.io/icons/icon/first-aid-kit
+- first-aid-kit-off | New concepts | https://tabler.io/icons/icon/first-aid-kit-off
+- lungs | New concepts | https://tabler.io/icons/icon/lungs
+- lungs-off | New concepts | https://tabler.io/icons/icon/lungs-off
+- massage | New concepts | https://tabler.io/icons/icon/massage
+- physiotherapist | New concepts | https://tabler.io/icons/icon/physiotherapist
+- plunger | New concepts | https://tabler.io/icons/icon/plunger
+- prescription | New concepts | https://tabler.io/icons/icon/prescription
+
+Laundry (34)
+-------
+- bleach-chlorine | New concepts | https://tabler.io/icons/icon/bleach-chlorine | Related only: triangle
+- bleach-no-chlorine | New concepts | https://tabler.io/icons/icon/bleach-no-chlorine | Related only: triangle
+- ironing | New concepts | https://tabler.io/icons/icon/ironing
+- ironing-1 | New concepts | https://tabler.io/icons/icon/ironing-1
+- ironing-2 | New concepts | https://tabler.io/icons/icon/ironing-2
+- ironing-3 | New concepts | https://tabler.io/icons/icon/ironing-3
+- ironing-off | New concepts | https://tabler.io/icons/icon/ironing-off
+- ironing-steam | New concepts | https://tabler.io/icons/icon/ironing-steam
+- ironing-steam-off | New concepts | https://tabler.io/icons/icon/ironing-steam-off
+- wash | New concepts | https://tabler.io/icons/icon/wash
+- wash-dry | New concepts | https://tabler.io/icons/icon/wash-dry
+- wash-dry-1 | New concepts | https://tabler.io/icons/icon/wash-dry-1
+- wash-dry-2 | New concepts | https://tabler.io/icons/icon/wash-dry-2
+- wash-dry-3 | New concepts | https://tabler.io/icons/icon/wash-dry-3
+- wash-dry-dip | New concepts | https://tabler.io/icons/icon/wash-dry-dip
+- wash-dry-flat | New concepts | https://tabler.io/icons/icon/wash-dry-flat
+- wash-dry-hang | New concepts | https://tabler.io/icons/icon/wash-dry-hang
+- wash-dry-off | New concepts | https://tabler.io/icons/icon/wash-dry-off
+- wash-dry-shade | New concepts | https://tabler.io/icons/icon/wash-dry-shade
+- wash-dryclean | New concepts | https://tabler.io/icons/icon/wash-dryclean
+- wash-dryclean-off | New concepts | https://tabler.io/icons/icon/wash-dryclean-off
+- wash-eco | New concepts | https://tabler.io/icons/icon/wash-eco
+- wash-gentle | New concepts | https://tabler.io/icons/icon/wash-gentle
+- wash-hand | New concepts | https://tabler.io/icons/icon/wash-hand
+- wash-off | New concepts | https://tabler.io/icons/icon/wash-off
+- wash-press | New concepts | https://tabler.io/icons/icon/wash-press
+- wash-temperature-1 | New concepts | https://tabler.io/icons/icon/wash-temperature-1
+- wash-temperature-2 | New concepts | https://tabler.io/icons/icon/wash-temperature-2
+- wash-temperature-3 | New concepts | https://tabler.io/icons/icon/wash-temperature-3
+- wash-temperature-4 | New concepts | https://tabler.io/icons/icon/wash-temperature-4
+- wash-temperature-5 | New concepts | https://tabler.io/icons/icon/wash-temperature-5
+- wash-temperature-6 | New concepts | https://tabler.io/icons/icon/wash-temperature-6
+- wash-tumble-dry | New concepts | https://tabler.io/icons/icon/wash-tumble-dry
+- wash-tumble-off | New concepts | https://tabler.io/icons/icon/wash-tumble-off
+
+Letters (3)
+-------
+- alpha | New concepts | https://tabler.io/icons/icon/alpha
+- beta | New concepts | https://tabler.io/icons/icon/beta
+- delta | New concepts | https://tabler.io/icons/icon/delta
+
+Logic (8)
+-----
+- logic-and | New concepts | https://tabler.io/icons/icon/logic-and
+- logic-buffer | New concepts | https://tabler.io/icons/icon/logic-buffer
+- logic-nand | New concepts | https://tabler.io/icons/icon/logic-nand
+- logic-nor | New concepts | https://tabler.io/icons/icon/logic-nor
+- logic-not | New concepts | https://tabler.io/icons/icon/logic-not
+- logic-or | New concepts | https://tabler.io/icons/icon/logic-or
+- logic-xnor | New concepts | https://tabler.io/icons/icon/logic-xnor
+- logic-xor | New concepts | https://tabler.io/icons/icon/logic-xor
+
+Map (20)
+---
+- fire-hydrant | New concepts | https://tabler.io/icons/icon/fire-hydrant
+- fire-hydrant-off | New concepts | https://tabler.io/icons/icon/fire-hydrant-off
+- fountain | New concepts | https://tabler.io/icons/icon/fountain
+- fountain-off | New concepts | https://tabler.io/icons/icon/fountain-off
+- geometry | New concepts | https://tabler.io/icons/icon/geometry
+- grave | New concepts | https://tabler.io/icons/icon/grave
+- grave-2 | New concepts | https://tabler.io/icons/icon/grave-2
+- lane | New concepts | https://tabler.io/icons/icon/lane
+- live-view | New concepts | https://tabler.io/icons/icon/live-view
+- medical-cross-circle | New concepts | https://tabler.io/icons/icon/medical-cross-circle | Related only: cross
+- monkeybar | New concepts | https://tabler.io/icons/icon/monkeybar
+- pokeball | New concepts | https://tabler.io/icons/icon/pokeball
+- pokeball-off | New concepts | https://tabler.io/icons/icon/pokeball-off
+- prison | New concepts | https://tabler.io/icons/icon/prison
+- traffic-lights | New concepts | https://tabler.io/icons/icon/traffic-lights
+- traffic-lights-off | New concepts | https://tabler.io/icons/icon/traffic-lights-off
+- volcano | New concepts | https://tabler.io/icons/icon/volcano
+- windsock | New concepts | https://tabler.io/icons/icon/windsock
+- zoom-money | New concepts | https://tabler.io/icons/icon/zoom-money | Related only: search
+- zoom-replace | New concepts | https://tabler.io/icons/icon/zoom-replace | Related only: search
+
+Math (48)
+----
+- abacus | New concepts | https://tabler.io/icons/icon/abacus
+- abacus-off | New concepts | https://tabler.io/icons/icon/abacus-off
+- backslash | New concepts | https://tabler.io/icons/icon/backslash
+- brackets-contain | New concepts | https://tabler.io/icons/icon/brackets-contain | Related only: brackets
+- brackets-contain-end | New concepts | https://tabler.io/icons/icon/brackets-contain-end | Related only: brackets
+- brackets-contain-start | New concepts | https://tabler.io/icons/icon/brackets-contain-start | Related only: brackets
+- math-1-divide-2 | New concepts | https://tabler.io/icons/icon/math-1-divide-2 | Related only: calculator
+- math-1-divide-3 | New concepts | https://tabler.io/icons/icon/math-1-divide-3 | Related only: calculator
+- math-cos | New concepts | https://tabler.io/icons/icon/math-cos | Related only: calculator
+- math-ctg | New concepts | https://tabler.io/icons/icon/math-ctg | Related only: calculator
+- math-equal-greater | New concepts | https://tabler.io/icons/icon/math-equal-greater | Related only: calculator
+- math-equal-lower | New concepts | https://tabler.io/icons/icon/math-equal-lower | Related only: calculator
+- math-function-y | New concepts | https://tabler.io/icons/icon/math-function-y | Related only: square-function
+- math-greater | New concepts | https://tabler.io/icons/icon/math-greater | Related only: calculator
+- math-integral | New concepts | https://tabler.io/icons/icon/math-integral | Related only: calculator
+- math-integrals | New concepts | https://tabler.io/icons/icon/math-integrals | Related only: calculator
+- math-lower | New concepts | https://tabler.io/icons/icon/math-lower | Related only: calculator
+- math-max | New concepts | https://tabler.io/icons/icon/math-max | Related only: calculator
+- math-max-min | New concepts | https://tabler.io/icons/icon/math-max-min | Related only: calculator
+- math-min | New concepts | https://tabler.io/icons/icon/math-min | Related only: calculator
+- math-not | New concepts | https://tabler.io/icons/icon/math-not | Related only: calculator
+- math-pi-divide-2 | New concepts | https://tabler.io/icons/icon/math-pi-divide-2 | Related only: pi
+- math-sec | New concepts | https://tabler.io/icons/icon/math-sec | Related only: calculator
+- math-sin | New concepts | https://tabler.io/icons/icon/math-sin | Related only: calculator
+- math-tg | New concepts | https://tabler.io/icons/icon/math-tg | Related only: calculator
+- matrix | New concepts | https://tabler.io/icons/icon/matrix
+- multiplier-0-5x | New concepts | https://tabler.io/icons/icon/multiplier-0-5x
+- multiplier-1-5x | New concepts | https://tabler.io/icons/icon/multiplier-1-5x
+- multiplier-1x | New concepts | https://tabler.io/icons/icon/multiplier-1x
+- multiplier-2x | New concepts | https://tabler.io/icons/icon/multiplier-2x
+- pendulum | New concepts | https://tabler.io/icons/icon/pendulum
+- percentage-0 | New concepts | https://tabler.io/icons/icon/percentage-0 | Related only: percent
+- percentage-10 | New concepts | https://tabler.io/icons/icon/percentage-10 | Related only: percent
+- percentage-100 | New concepts | https://tabler.io/icons/icon/percentage-100 | Related only: percent
+- percentage-20 | New concepts | https://tabler.io/icons/icon/percentage-20 | Related only: percent
+- percentage-25 | New concepts | https://tabler.io/icons/icon/percentage-25 | Related only: percent
+- percentage-30 | New concepts | https://tabler.io/icons/icon/percentage-30 | Related only: percent
+- percentage-33 | New concepts | https://tabler.io/icons/icon/percentage-33 | Related only: percent
+- percentage-40 | New concepts | https://tabler.io/icons/icon/percentage-40 | Related only: percent
+- percentage-50 | New concepts | https://tabler.io/icons/icon/percentage-50 | Related only: percent
+- percentage-60 | New concepts | https://tabler.io/icons/icon/percentage-60 | Related only: percent
+- percentage-66 | New concepts | https://tabler.io/icons/icon/percentage-66 | Related only: percent
+- percentage-70 | New concepts | https://tabler.io/icons/icon/percentage-70 | Related only: percent
+- percentage-75 | New concepts | https://tabler.io/icons/icon/percentage-75 | Related only: percent
+- percentage-80 | New concepts | https://tabler.io/icons/icon/percentage-80 | Related only: percent
+- percentage-90 | New concepts | https://tabler.io/icons/icon/percentage-90 | Related only: percent
+- plus-equal | New concepts | https://tabler.io/icons/icon/plus-equal | Related only: plus
+- x-power-y | New concepts | https://tabler.io/icons/icon/x-power-y | Related only: close
+
+Media (21)
+-----
+- camera-moon | New concepts | https://tabler.io/icons/icon/camera-moon | Related only: camera
+- clef-staff | New concepts | https://tabler.io/icons/icon/clef-staff | Related only: clef-treble
+- keyframe-align-center | New concepts | https://tabler.io/icons/icon/keyframe-align-center | Related only: diamond
+- photo-compare | New concepts | https://tabler.io/icons/icon/photo-compare | Related only: image
+- rewind-backward-10 | New concepts | https://tabler.io/icons/icon/rewind-backward-10 | Related only: rewind
+- rewind-backward-15 | New concepts | https://tabler.io/icons/icon/rewind-backward-15 | Related only: rewind
+- rewind-backward-20 | New concepts | https://tabler.io/icons/icon/rewind-backward-20 | Related only: rewind
+- rewind-backward-30 | New concepts | https://tabler.io/icons/icon/rewind-backward-30 | Related only: rewind
+- rewind-backward-40 | New concepts | https://tabler.io/icons/icon/rewind-backward-40 | Related only: rewind
+- rewind-backward-5 | New concepts | https://tabler.io/icons/icon/rewind-backward-5 | Related only: rewind
+- rewind-backward-50 | New concepts | https://tabler.io/icons/icon/rewind-backward-50 | Related only: rewind
+- rewind-backward-60 | New concepts | https://tabler.io/icons/icon/rewind-backward-60 | Related only: rewind
+- rewind-forward-10 | New concepts | https://tabler.io/icons/icon/rewind-forward-10 | Related only: rewind
+- rewind-forward-15 | New concepts | https://tabler.io/icons/icon/rewind-forward-15 | Related only: rewind
+- rewind-forward-20 | New concepts | https://tabler.io/icons/icon/rewind-forward-20 | Related only: rewind
+- rewind-forward-30 | New concepts | https://tabler.io/icons/icon/rewind-forward-30 | Related only: rewind
+- rewind-forward-40 | New concepts | https://tabler.io/icons/icon/rewind-forward-40 | Related only: rewind
+- rewind-forward-5 | New concepts | https://tabler.io/icons/icon/rewind-forward-5 | Related only: rewind
+- rewind-forward-50 | New concepts | https://tabler.io/icons/icon/rewind-forward-50 | Related only: rewind
+- rewind-forward-60 | New concepts | https://tabler.io/icons/icon/rewind-forward-60 | Related only: rewind
+- shareplay | New concepts | https://tabler.io/icons/icon/shareplay
+
+Mood (40)
+----
+- mood-annoyed | New concepts | https://tabler.io/icons/icon/mood-annoyed
+- mood-annoyed-2 | New concepts | https://tabler.io/icons/icon/mood-annoyed-2
+- mood-bitcoin | New concepts | https://tabler.io/icons/icon/mood-bitcoin
+- mood-boy | New concepts | https://tabler.io/icons/icon/mood-boy
+- mood-check | New concepts | https://tabler.io/icons/icon/mood-check
+- mood-cog | New concepts | https://tabler.io/icons/icon/mood-cog
+- mood-confused | New concepts | https://tabler.io/icons/icon/mood-confused
+- mood-cry | New concepts | https://tabler.io/icons/icon/mood-cry
+- mood-dollar | New concepts | https://tabler.io/icons/icon/mood-dollar
+- mood-edit | New concepts | https://tabler.io/icons/icon/mood-edit
+- mood-heart | New concepts | https://tabler.io/icons/icon/mood-heart
+- mood-kid | New concepts | https://tabler.io/icons/icon/mood-kid
+- mood-look-down | New concepts | https://tabler.io/icons/icon/mood-look-down
+- mood-look-left | New concepts | https://tabler.io/icons/icon/mood-look-left
+- mood-look-right | New concepts | https://tabler.io/icons/icon/mood-look-right
+- mood-look-up | New concepts | https://tabler.io/icons/icon/mood-look-up
+- mood-minus | New concepts | https://tabler.io/icons/icon/mood-minus
+- mood-nerd | New concepts | https://tabler.io/icons/icon/mood-nerd
+- mood-nervous | New concepts | https://tabler.io/icons/icon/mood-nervous
+- mood-off | New concepts | https://tabler.io/icons/icon/mood-off
+- mood-pin | New concepts | https://tabler.io/icons/icon/mood-pin
+- mood-puzzled | New concepts | https://tabler.io/icons/icon/mood-puzzled
+- mood-sad-dizzy | New concepts | https://tabler.io/icons/icon/mood-sad-dizzy | Related only: face-slightly-frowning
+- mood-sad-squint | New concepts | https://tabler.io/icons/icon/mood-sad-squint | Related only: face-slightly-frowning
+- mood-search | New concepts | https://tabler.io/icons/icon/mood-search
+- mood-share | New concepts | https://tabler.io/icons/icon/mood-share
+- mood-sick | New concepts | https://tabler.io/icons/icon/mood-sick
+- mood-silence | New concepts | https://tabler.io/icons/icon/mood-silence
+- mood-sing | New concepts | https://tabler.io/icons/icon/mood-sing
+- mood-smile-dizzy | New concepts | https://tabler.io/icons/icon/mood-smile-dizzy | Related only: face-slightly-smiling
+- mood-spark | New concepts | https://tabler.io/icons/icon/mood-spark
+- mood-surprised | New concepts | https://tabler.io/icons/icon/mood-surprised
+- mood-tongue | New concepts | https://tabler.io/icons/icon/mood-tongue
+- mood-tongue-wink | New concepts | https://tabler.io/icons/icon/mood-tongue-wink
+- mood-tongue-wink-2 | New concepts | https://tabler.io/icons/icon/mood-tongue-wink-2
+- mood-up | New concepts | https://tabler.io/icons/icon/mood-up
+- mood-wink | New concepts | https://tabler.io/icons/icon/mood-wink
+- mood-wink-2 | New concepts | https://tabler.io/icons/icon/mood-wink-2
+- mood-x | New concepts | https://tabler.io/icons/icon/mood-x
+- poo | New concepts | https://tabler.io/icons/icon/poo
+
+Nature (11)
+------
+- acorn | New concepts | https://tabler.io/icons/icon/acorn
+- crystal-ball | New concepts | https://tabler.io/icons/icon/crystal-ball
+- drop-circle | New concepts | https://tabler.io/icons/icon/drop-circle
+- iceberg | New concepts | https://tabler.io/icons/icon/iceberg
+- leaf-maple | New concepts | https://tabler.io/icons/icon/leaf-maple | Related only: leaf
+- meteor | New concepts | https://tabler.io/icons/icon/meteor
+- meteor-off | New concepts | https://tabler.io/icons/icon/meteor-off
+- ripple | New concepts | https://tabler.io/icons/icon/ripple
+- ripple-off | New concepts | https://tabler.io/icons/icon/ripple-off
+- twig | New concepts | https://tabler.io/icons/icon/twig
+- wood | New concepts | https://tabler.io/icons/icon/wood
+
+Photography (12)
+-----------
+- brightness-auto | New concepts | https://tabler.io/icons/icon/brightness-auto | Related only: sun
+- exposure-0 | New concepts | https://tabler.io/icons/icon/exposure-0 | Related only: contrast
+- hdr | New concepts | https://tabler.io/icons/icon/hdr
+- image-in-picture | New concepts | https://tabler.io/icons/icon/image-in-picture | Related only: image
+- photo-sensor | New concepts | https://tabler.io/icons/icon/photo-sensor | Related only: image
+- photo-sensor-2 | New concepts | https://tabler.io/icons/icon/photo-sensor-2 | Related only: image
+- photo-sensor-3 | New concepts | https://tabler.io/icons/icon/photo-sensor-3 | Related only: image
+- polaroid | New concepts | https://tabler.io/icons/icon/polaroid
+- shadow | New concepts | https://tabler.io/icons/icon/shadow
+- shadow-off | New concepts | https://tabler.io/icons/icon/shadow-off
+- tilt-shift | New concepts | https://tabler.io/icons/icon/tilt-shift
+- tilt-shift-off | New concepts | https://tabler.io/icons/icon/tilt-shift-off
+
+Shapes (48)
+------
+- circle-asterisk | New concepts | https://tabler.io/icons/icon/circle-asterisk | Related only: circle
+- circle-half | New concepts | https://tabler.io/icons/icon/circle-half | Related only: circle
+- circle-half-2 | New concepts | https://tabler.io/icons/icon/circle-half-2 | Related only: circle
+- circle-triangle | New concepts | https://tabler.io/icons/icon/circle-triangle | Related only: circle
+- circles-dots | New concepts | https://tabler.io/icons/icon/circles-dots | Related only: circle-pile
+- circles-relation | New concepts | https://tabler.io/icons/icon/circles-relation | Related only: circle-pile
+- diabolo | New concepts | https://tabler.io/icons/icon/diabolo
+- diabolo-off | New concepts | https://tabler.io/icons/icon/diabolo-off
+- diabolo-plus | New concepts | https://tabler.io/icons/icon/diabolo-plus
+- diamonds | New concepts | https://tabler.io/icons/icon/diamonds
+- frustum | New concepts | https://tabler.io/icons/icon/frustum
+- frustum-off | New concepts | https://tabler.io/icons/icon/frustum-off
+- frustum-plus | New concepts | https://tabler.io/icons/icon/frustum-plus
+- hearts | New concepts | https://tabler.io/icons/icon/hearts
+- hearts-off | New concepts | https://tabler.io/icons/icon/hearts-off
+- hemisphere | New concepts | https://tabler.io/icons/icon/hemisphere
+- hemisphere-off | New concepts | https://tabler.io/icons/icon/hemisphere-off
+- hemisphere-plus | New concepts | https://tabler.io/icons/icon/hemisphere-plus
+- hexagon-3d | New concepts | https://tabler.io/icons/icon/hexagon-3d | Related only: hexagon
+- hexagon-asterisk | New concepts | https://tabler.io/icons/icon/hexagon-asterisk | Related only: hexagon
+- hexagon-plus-2 | New concepts | https://tabler.io/icons/icon/hexagon-plus-2 | Related only: hexagon
+- hexagonal-prism | New concepts | https://tabler.io/icons/icon/hexagonal-prism
+- hexagonal-prism-off | New concepts | https://tabler.io/icons/icon/hexagonal-prism-off
+- hexagonal-prism-plus | New concepts | https://tabler.io/icons/icon/hexagonal-prism-plus
+- hexagonal-pyramid | New concepts | https://tabler.io/icons/icon/hexagonal-pyramid
+- hexagonal-pyramid-off | New concepts | https://tabler.io/icons/icon/hexagonal-pyramid-off
+- hexagonal-pyramid-plus | New concepts | https://tabler.io/icons/icon/hexagonal-pyramid-plus
+- irregular-polyhedron | New concepts | https://tabler.io/icons/icon/irregular-polyhedron
+- irregular-polyhedron-off | New concepts | https://tabler.io/icons/icon/irregular-polyhedron-off
+- irregular-polyhedron-plus | New concepts | https://tabler.io/icons/icon/irregular-polyhedron-plus
+- jewish-star | New concepts | https://tabler.io/icons/icon/jewish-star
+- octahedron | New concepts | https://tabler.io/icons/icon/octahedron
+- octahedron-off | New concepts | https://tabler.io/icons/icon/octahedron-off
+- octahedron-plus | New concepts | https://tabler.io/icons/icon/octahedron-plus
+- perspective | New concepts | https://tabler.io/icons/icon/perspective
+- perspective-off | New concepts | https://tabler.io/icons/icon/perspective-off
+- prism | New concepts | https://tabler.io/icons/icon/prism
+- prism-off | New concepts | https://tabler.io/icons/icon/prism-off
+- prism-plus | New concepts | https://tabler.io/icons/icon/prism-plus
+- rectangle-rounded-bottom | New concepts | https://tabler.io/icons/icon/rectangle-rounded-bottom | Related only: rectangle-horizontal
+- rectangle-rounded-top | New concepts | https://tabler.io/icons/icon/rectangle-rounded-top | Related only: rectangle-horizontal
+- rosette-asterisk | New concepts | https://tabler.io/icons/icon/rosette-asterisk | Related only: badge
+- sphere-2 | New concepts | https://tabler.io/icons/icon/sphere-2 | Related only: globe
+- square-rotated-asterisk | New concepts | https://tabler.io/icons/icon/square-rotated-asterisk | Related only: diamond
+- square-rotated-forbid | New concepts | https://tabler.io/icons/icon/square-rotated-forbid | Related only: diamond
+- square-rotated-forbid-2 | New concepts | https://tabler.io/icons/icon/square-rotated-forbid-2 | Related only: diamond
+- squares-selected | New concepts | https://tabler.io/icons/icon/squares-selected | Related only: grid-2x2
+- triangles | New concepts | https://tabler.io/icons/icon/triangles
+
+Sport (28)
+-----
+- acrobatic | New concepts | https://tabler.io/icons/icon/acrobatic
+- cliff-jumping | New concepts | https://tabler.io/icons/icon/cliff-jumping
+- curling | New concepts | https://tabler.io/icons/icon/curling
+- disc-golf | New concepts | https://tabler.io/icons/icon/disc-golf | Related only: disc
+- exercise-ball | New concepts | https://tabler.io/icons/icon/exercise-ball
+- gymnastics | New concepts | https://tabler.io/icons/icon/gymnastics
+- hula-hoop | New concepts | https://tabler.io/icons/icon/hula-hoop
+- jump-rope | New concepts | https://tabler.io/icons/icon/jump-rope
+- karate | New concepts | https://tabler.io/icons/icon/karate
+- meeple | New concepts | https://tabler.io/icons/icon/meeple
+- olympic-torch | New concepts | https://tabler.io/icons/icon/olympic-torch
+- olympics | New concepts | https://tabler.io/icons/icon/olympics
+- olympics-off | New concepts | https://tabler.io/icons/icon/olympics-off
+- play-basketball | New concepts | https://tabler.io/icons/icon/play-basketball | Related only: play
+- play-football | New concepts | https://tabler.io/icons/icon/play-football | Related only: play
+- play-handball | New concepts | https://tabler.io/icons/icon/play-handball | Related only: play
+- play-volleyball | New concepts | https://tabler.io/icons/icon/play-volleyball | Related only: play
+- roller-skating | New concepts | https://tabler.io/icons/icon/roller-skating
+- scoreboard | New concepts | https://tabler.io/icons/icon/scoreboard
+- scuba-diving | New concepts | https://tabler.io/icons/icon/scuba-diving
+- scuba-diving-tank | New concepts | https://tabler.io/icons/icon/scuba-diving-tank
+- skateboarding | New concepts | https://tabler.io/icons/icon/skateboarding
+- ski-jumping | New concepts | https://tabler.io/icons/icon/ski-jumping
+- sport-billiard | New concepts | https://tabler.io/icons/icon/sport-billiard
+- stretching | New concepts | https://tabler.io/icons/icon/stretching
+- stretching-2 | New concepts | https://tabler.io/icons/icon/stretching-2
+- treadmill | New concepts | https://tabler.io/icons/icon/treadmill
+- waterpolo | New concepts | https://tabler.io/icons/icon/waterpolo
+
+Symbols (15)
+-------
+- ankh | New concepts | https://tabler.io/icons/icon/ankh
+- ce | New concepts | https://tabler.io/icons/icon/ce
+- ce-off | New concepts | https://tabler.io/icons/icon/ce-off
+- confucius | New concepts | https://tabler.io/icons/icon/confucius
+- fish-christianity | New concepts | https://tabler.io/icons/icon/fish-christianity | Related only: fish
+- menorah | New concepts | https://tabler.io/icons/icon/menorah
+- om | New concepts | https://tabler.io/icons/icon/om
+- rating-12-plus | New concepts | https://tabler.io/icons/icon/rating-12-plus
+- rating-14-plus | New concepts | https://tabler.io/icons/icon/rating-14-plus
+- rating-16-plus | New concepts | https://tabler.io/icons/icon/rating-16-plus
+- rating-18-plus | New concepts | https://tabler.io/icons/icon/rating-18-plus
+- rating-21-plus | New concepts | https://tabler.io/icons/icon/rating-21-plus
+- servicemark | New concepts | https://tabler.io/icons/icon/servicemark
+- torii | New concepts | https://tabler.io/icons/icon/torii
+- trademark | New concepts | https://tabler.io/icons/icon/trademark
+
+System (117)
+------
+- ad-circle | New concepts | https://tabler.io/icons/icon/ad-circle | Related only: ad
+- affiliate | New concepts | https://tabler.io/icons/icon/affiliate
+- alarm-average | New concepts | https://tabler.io/icons/icon/alarm-average | Related only: alarm-clock
+- alarm-snooze | New concepts | https://tabler.io/icons/icon/alarm-snooze | Related only: alarm-clock
+- app-window-bottom | New concepts | https://tabler.io/icons/icon/app-window-bottom | Related only: app-window
+- app-window-bottom-left | New concepts | https://tabler.io/icons/icon/app-window-bottom-left | Related only: app-window
+- app-window-bottom-right | New concepts | https://tabler.io/icons/icon/app-window-bottom-right | Related only: app-window
+- app-window-center | New concepts | https://tabler.io/icons/icon/app-window-center | Related only: app-window
+- bell-z | New concepts | https://tabler.io/icons/icon/bell-z | Related only: bell
+- blob | New concepts | https://tabler.io/icons/icon/blob
+- blob-dashed | New concepts | https://tabler.io/icons/icon/blob-dashed
+- calendar-dot | New concepts | https://tabler.io/icons/icon/calendar-dot | Related only: calendar
+- calendar-sad | New concepts | https://tabler.io/icons/icon/calendar-sad | Related only: calendar
+- calendar-smile | New concepts | https://tabler.io/icons/icon/calendar-smile | Related only: calendar
+- calendar-user | New concepts | https://tabler.io/icons/icon/calendar-user | Related only: calendar
+- click | New concepts | https://tabler.io/icons/icon/click
+- clock-24 | New concepts | https://tabler.io/icons/icon/clock-24 | Related only: clock
+- clock-play | New concepts | https://tabler.io/icons/icon/clock-play | Related only: clock
+- clock-record | New concepts | https://tabler.io/icons/icon/clock-record | Related only: clock
+- clock-stop | New concepts | https://tabler.io/icons/icon/clock-stop | Related only: clock
+- cloud-network | New concepts | https://tabler.io/icons/icon/cloud-network | Related only: cloud
+- creative-commons-nc | New concepts | https://tabler.io/icons/icon/creative-commons-nc | Related only: creative-commons
+- creative-commons-nd | New concepts | https://tabler.io/icons/icon/creative-commons-nd | Related only: creative-commons
+- creative-commons-sa | New concepts | https://tabler.io/icons/icon/creative-commons-sa | Related only: creative-commons
+- creative-commons-zero | New concepts | https://tabler.io/icons/icon/creative-commons-zero | Related only: creative-commons
+- credits | New concepts | https://tabler.io/icons/icon/credits
+- cube-unfolded | New concepts | https://tabler.io/icons/icon/cube-unfolded | Related only: box
+- curly-loop | New concepts | https://tabler.io/icons/icon/curly-loop
+- database-smile | New concepts | https://tabler.io/icons/icon/database-smile | Related only: database
+- deselect | New concepts | https://tabler.io/icons/icon/deselect
+- ear-scan | New concepts | https://tabler.io/icons/icon/ear-scan | Related only: ear
+- face-id-error | New concepts | https://tabler.io/icons/icon/face-id-error | Related only: scan-face
+- filters | New concepts | https://tabler.io/icons/icon/filters
+- focus-centered | New concepts | https://tabler.io/icons/icon/focus-centered | Related only: focus
+- free-rights | New concepts | https://tabler.io/icons/icon/free-rights
+- history-toggle | New concepts | https://tabler.io/icons/icon/history-toggle | Related only: history
+- hours-12 | New concepts | https://tabler.io/icons/icon/hours-12
+- hours-24 | New concepts | https://tabler.io/icons/icon/hours-24
+- input-check | New concepts | https://tabler.io/icons/icon/input-check
+- input-x | New concepts | https://tabler.io/icons/icon/input-x
+- label-important | New concepts | https://tabler.io/icons/icon/label-important | Related only: tag
+- ladder | New concepts | https://tabler.io/icons/icon/ladder
+- ladder-off | New concepts | https://tabler.io/icons/icon/ladder-off
+- layout-bottombar-inactive | New concepts | https://tabler.io/icons/icon/layout-bottombar-inactive | Related only: panel-bottom
+- layout-navbar-inactive | New concepts | https://tabler.io/icons/icon/layout-navbar-inactive | Related only: panel-top
+- layout-sidebar-inactive | New concepts | https://tabler.io/icons/icon/layout-sidebar-inactive | Related only: panel-left
+- layout-sidebar-right-inactive | New concepts | https://tabler.io/icons/icon/layout-sidebar-right-inactive | Related only: panel-right
+- list-letters | New concepts | https://tabler.io/icons/icon/list-letters | Related only: list
+- meter-cube | New concepts | https://tabler.io/icons/icon/meter-cube
+- meter-square | New concepts | https://tabler.io/icons/icon/meter-square
+- no-copyright | New concepts | https://tabler.io/icons/icon/no-copyright
+- no-creative-commons | New concepts | https://tabler.io/icons/icon/no-creative-commons
+- no-derivatives | New concepts | https://tabler.io/icons/icon/no-derivatives
+- password-fingerprint | New concepts | https://tabler.io/icons/icon/password-fingerprint | Related only: square-asterisk
+- password-mobile-phone | New concepts | https://tabler.io/icons/icon/password-mobile-phone | Related only: square-asterisk
+- password-user | New concepts | https://tabler.io/icons/icon/password-user | Related only: square-asterisk
+- paywall | New concepts | https://tabler.io/icons/icon/paywall
+- pin-end | New concepts | https://tabler.io/icons/icon/pin-end | Related only: pin
+- pin-invoke | New concepts | https://tabler.io/icons/icon/pin-invoke | Related only: pin
+- pointer-collaboration | New concepts | https://tabler.io/icons/icon/pointer-collaboration | Related only: pointer
+- pointer-collaboration-2 | New concepts | https://tabler.io/icons/icon/pointer-collaboration-2 | Related only: pointer
+- premium-rights | New concepts | https://tabler.io/icons/icon/premium-rights
+- prism-light | New concepts | https://tabler.io/icons/icon/prism-light
+- progress | New concepts | https://tabler.io/icons/icon/progress
+- progress-alert | New concepts | https://tabler.io/icons/icon/progress-alert
+- progress-bolt | New concepts | https://tabler.io/icons/icon/progress-bolt
+- progress-check | New concepts | https://tabler.io/icons/icon/progress-check
+- progress-down | New concepts | https://tabler.io/icons/icon/progress-down
+- progress-help | New concepts | https://tabler.io/icons/icon/progress-help
+- progress-x | New concepts | https://tabler.io/icons/icon/progress-x
+- protocol | New concepts | https://tabler.io/icons/icon/protocol
+- reduce-motion | New concepts | https://tabler.io/icons/icon/reduce-motion
+- reorder | New concepts | https://tabler.io/icons/icon/reorder
+- reserved-line | New concepts | https://tabler.io/icons/icon/reserved-line
+- route-scan | New concepts | https://tabler.io/icons/icon/route-scan | Related only: route
+- sandbox | New concepts | https://tabler.io/icons/icon/sandbox
+- scan-position | New concepts | https://tabler.io/icons/icon/scan-position | Related only: scan
+- secret-phrases | New concepts | https://tabler.io/icons/icon/secret-phrases
+- settings-automation | New concepts | https://tabler.io/icons/icon/settings-automation | Related only: settings
+- shield-checkered | New concepts | https://tabler.io/icons/icon/shield-checkered | Related only: shield
+- shield-chevron | New concepts | https://tabler.io/icons/icon/shield-chevron | Related only: shield
+- sos | New concepts | https://tabler.io/icons/icon/sos
+- spiral | New concepts | https://tabler.io/icons/icon/spiral
+- spiral-off | New concepts | https://tabler.io/icons/icon/spiral-off
+- square-f0 | New concepts | https://tabler.io/icons/icon/square-f0 | Related only: square
+- square-f1 | New concepts | https://tabler.io/icons/icon/square-f1 | Related only: square
+- square-f2 | New concepts | https://tabler.io/icons/icon/square-f2 | Related only: square
+- square-f3 | New concepts | https://tabler.io/icons/icon/square-f3 | Related only: square
+- square-f4 | New concepts | https://tabler.io/icons/icon/square-f4 | Related only: square
+- square-f5 | New concepts | https://tabler.io/icons/icon/square-f5 | Related only: square
+- square-f6 | New concepts | https://tabler.io/icons/icon/square-f6 | Related only: square
+- square-f7 | New concepts | https://tabler.io/icons/icon/square-f7 | Related only: square
+- square-f8 | New concepts | https://tabler.io/icons/icon/square-f8 | Related only: square
+- square-f9 | New concepts | https://tabler.io/icons/icon/square-f9 | Related only: square
+- status-change | New concepts | https://tabler.io/icons/icon/status-change
+- swipe | New concepts | https://tabler.io/icons/icon/swipe
+- texture | New concepts | https://tabler.io/icons/icon/texture
+- tilde | New concepts | https://tabler.io/icons/icon/tilde
+- time-duration-0 | New concepts | https://tabler.io/icons/icon/time-duration-0
+- time-duration-10 | New concepts | https://tabler.io/icons/icon/time-duration-10
+- time-duration-15 | New concepts | https://tabler.io/icons/icon/time-duration-15
+- time-duration-30 | New concepts | https://tabler.io/icons/icon/time-duration-30
+- time-duration-45 | New concepts | https://tabler.io/icons/icon/time-duration-45
+- time-duration-5 | New concepts | https://tabler.io/icons/icon/time-duration-5
+- time-duration-60 | New concepts | https://tabler.io/icons/icon/time-duration-60
+- time-duration-90 | New concepts | https://tabler.io/icons/icon/time-duration-90
+- time-duration-off | New concepts | https://tabler.io/icons/icon/time-duration-off
+- tooltip | New concepts | https://tabler.io/icons/icon/tooltip
+- trowel | New concepts | https://tabler.io/icons/icon/trowel
+- uhd | New concepts | https://tabler.io/icons/icon/uhd
+- vacuum-cleaner | New concepts | https://tabler.io/icons/icon/vacuum-cleaner
+- viewport-short | New concepts | https://tabler.io/icons/icon/viewport-short
+- viewport-tall | New concepts | https://tabler.io/icons/icon/viewport-tall
+- virtual-space | New concepts | https://tabler.io/icons/icon/virtual-space
+- vs | New concepts | https://tabler.io/icons/icon/vs
+- xxx | New concepts | https://tabler.io/icons/icon/xxx
+- zoom-scan | New concepts | https://tabler.io/icons/icon/zoom-scan | Related only: search
+
+Text (49)
+----
+- a-b-2 | New concepts | https://tabler.io/icons/icon/a-b-2
+- a-b-off | New concepts | https://tabler.io/icons/icon/a-b-off
+- align-box-center-stretch | New concepts | https://tabler.io/icons/icon/align-box-center-stretch
+- align-box-left-stretch | New concepts | https://tabler.io/icons/icon/align-box-left-stretch
+- align-box-right-stretch | New concepts | https://tabler.io/icons/icon/align-box-right-stretch
+- alphabet-arabic | New concepts | https://tabler.io/icons/icon/alphabet-arabic
+- alphabet-bangla | New concepts | https://tabler.io/icons/icon/alphabet-bangla
+- alphabet-chinese | New concepts | https://tabler.io/icons/icon/alphabet-chinese
+- alphabet-cyrillic | New concepts | https://tabler.io/icons/icon/alphabet-cyrillic
+- alphabet-devanagari | New concepts | https://tabler.io/icons/icon/alphabet-devanagari
+- alphabet-ethiopic | New concepts | https://tabler.io/icons/icon/alphabet-ethiopic
+- alphabet-georgian | New concepts | https://tabler.io/icons/icon/alphabet-georgian
+- alphabet-greek | New concepts | https://tabler.io/icons/icon/alphabet-greek
+- alphabet-hebrew | New concepts | https://tabler.io/icons/icon/alphabet-hebrew
+- alphabet-japanese | New concepts | https://tabler.io/icons/icon/alphabet-japanese
+- alphabet-korean | New concepts | https://tabler.io/icons/icon/alphabet-korean
+- alphabet-polish | New concepts | https://tabler.io/icons/icon/alphabet-polish
+- alphabet-runes | New concepts | https://tabler.io/icons/icon/alphabet-runes
+- alphabet-thai | New concepts | https://tabler.io/icons/icon/alphabet-thai
+- baseline-density-large | New concepts | https://tabler.io/icons/icon/baseline-density-large | Related only: baseline
+- baseline-density-medium | New concepts | https://tabler.io/icons/icon/baseline-density-medium | Related only: baseline
+- baseline-density-small | New concepts | https://tabler.io/icons/icon/baseline-density-small | Related only: baseline
+- bible | New concepts | https://tabler.io/icons/icon/bible
+- code-asterisk | New concepts | https://tabler.io/icons/icon/code-asterisk | Related only: code
+- code-circle | New concepts | https://tabler.io/icons/icon/code-circle | Related only: code
+- code-circle-2 | New concepts | https://tabler.io/icons/icon/code-circle-2 | Related only: code
+- columns-1 | New concepts | https://tabler.io/icons/icon/columns-1 | Related only: columns
+- columns-balanced | New concepts | https://tabler.io/icons/icon/columns-balanced | Related only: columns
+- columns-unbalanced | New concepts | https://tabler.io/icons/icon/columns-unbalanced | Related only: columns
+- float-center | New concepts | https://tabler.io/icons/icon/float-center
+- float-left | New concepts | https://tabler.io/icons/icon/float-left
+- float-none | New concepts | https://tabler.io/icons/icon/float-none
+- float-right | New concepts | https://tabler.io/icons/icon/float-right
+- language-hiragana | New concepts | https://tabler.io/icons/icon/language-hiragana | Related only: languages
+- language-katakana | New concepts | https://tabler.io/icons/icon/language-katakana | Related only: languages
+- markdown | New concepts | https://tabler.io/icons/icon/markdown
+- markdown-off | New concepts | https://tabler.io/icons/icon/markdown-off
+- notdef | New concepts | https://tabler.io/icons/icon/notdef
+- overline | New concepts | https://tabler.io/icons/icon/overline
+- sort-off | New concepts | https://tabler.io/icons/icon/sort-off
+- tex | New concepts | https://tabler.io/icons/icon/tex
+- text-direction-ltr | New concepts | https://tabler.io/icons/icon/text-direction-ltr | Related only: align-left
+- text-direction-rtl | New concepts | https://tabler.io/icons/icon/text-direction-rtl | Related only: align-left
+- text-orientation | New concepts | https://tabler.io/icons/icon/text-orientation | Related only: align-left
+- text-regex-asterisk | New concepts | https://tabler.io/icons/icon/text-regex-asterisk | Related only: align-left
+- text-regex-end | New concepts | https://tabler.io/icons/icon/text-regex-end | Related only: align-left
+- text-regex-start | New concepts | https://tabler.io/icons/icon/text-regex-start | Related only: align-left
+- text-width | New concepts | https://tabler.io/icons/icon/text-width | Related only: align-left
+- text-wrap-disabled | New concepts | https://tabler.io/icons/icon/text-wrap-disabled | Related only: text-wrap
+
+Vehicles (46)
+--------
+- backhoe | New concepts | https://tabler.io/icons/icon/backhoe
+- bulldozer | New concepts | https://tabler.io/icons/icon/bulldozer
+- bus-stop | New concepts | https://tabler.io/icons/icon/bus-stop | Related only: bus
+- car-4wd | New concepts | https://tabler.io/icons/icon/car-4wd | Related only: car
+- car-crane | New concepts | https://tabler.io/icons/icon/car-crane | Related only: car
+- car-crash | New concepts | https://tabler.io/icons/icon/car-crash | Related only: car
+- car-door | New concepts | https://tabler.io/icons/icon/car-door | Related only: car
+- car-fan | New concepts | https://tabler.io/icons/icon/car-fan | Related only: car
+- car-fan-1 | New concepts | https://tabler.io/icons/icon/car-fan-1 | Related only: car
+- car-fan-2 | New concepts | https://tabler.io/icons/icon/car-fan-2 | Related only: car
+- car-fan-3 | New concepts | https://tabler.io/icons/icon/car-fan-3 | Related only: car
+- car-fan-auto | New concepts | https://tabler.io/icons/icon/car-fan-auto | Related only: car
+- car-lifter | New concepts | https://tabler.io/icons/icon/car-lifter | Related only: car
+- car-suspension | New concepts | https://tabler.io/icons/icon/car-suspension | Related only: car
+- car-suv | New concepts | https://tabler.io/icons/icon/car-suv | Related only: car
+- car-turbine | New concepts | https://tabler.io/icons/icon/car-turbine | Related only: car
+- crane | New concepts | https://tabler.io/icons/icon/crane
+- crane-off | New concepts | https://tabler.io/icons/icon/crane-off
+- drawbar-trailer | New concepts | https://tabler.io/icons/icon/drawbar-trailer
+- ferry | New concepts | https://tabler.io/icons/icon/ferry
+- firetruck | New concepts | https://tabler.io/icons/icon/firetruck
+- garden-cart | New concepts | https://tabler.io/icons/icon/garden-cart
+- garden-cart-off | New concepts | https://tabler.io/icons/icon/garden-cart-off
+- helicopter-landing | New concepts | https://tabler.io/icons/icon/helicopter-landing | Related only: helicopter
+- jetpack | New concepts | https://tabler.io/icons/icon/jetpack
+- jetski | New concepts | https://tabler.io/icons/icon/jetski
+- parachute | New concepts | https://tabler.io/icons/icon/parachute
+- parachute-off | New concepts | https://tabler.io/icons/icon/parachute-off
+- propeller | New concepts | https://tabler.io/icons/icon/propeller
+- propeller-off | New concepts | https://tabler.io/icons/icon/propeller-off
+- scooter-electric | New concepts | https://tabler.io/icons/icon/scooter-electric | Related only: scooter
+- segway | New concepts | https://tabler.io/icons/icon/segway
+- semi-trailer | New concepts | https://tabler.io/icons/icon/semi-trailer
+- skateboard | New concepts | https://tabler.io/icons/icon/skateboard
+- skateboard-off | New concepts | https://tabler.io/icons/icon/skateboard-off
+- sleigh | New concepts | https://tabler.io/icons/icon/sleigh
+- speedboat | New concepts | https://tabler.io/icons/icon/speedboat
+- submarine | New concepts | https://tabler.io/icons/icon/submarine
+- tank | New concepts | https://tabler.io/icons/icon/tank
+- track | New concepts | https://tabler.io/icons/icon/track
+- unicycle | New concepts | https://tabler.io/icons/icon/unicycle
+- wiper | New concepts | https://tabler.io/icons/icon/wiper
+- wiper-wash | New concepts | https://tabler.io/icons/icon/wiper-wash
+- wrecking-ball | New concepts | https://tabler.io/icons/icon/wrecking-ball
+- zeppelin | New concepts | https://tabler.io/icons/icon/zeppelin
+- zeppelin-off | New concepts | https://tabler.io/icons/icon/zeppelin-off
+
+Version control (5)
+---------------
+- git-branch-deleted | New concepts | https://tabler.io/icons/icon/git-branch-deleted | Related only: git-branch
+- git-cherry-pick | New concepts | https://tabler.io/icons/icon/git-cherry-pick
+- git-merge-queue | New concepts | https://tabler.io/icons/icon/git-merge-queue | Related only: git-merge
+- git-pull-request-conflict | New concepts | https://tabler.io/icons/icon/git-pull-request-conflict | Related only: git-pull-request
+- git-pull-request-unlisted | New concepts | https://tabler.io/icons/icon/git-pull-request-unlisted | Related only: git-pull-request
+
+Weather (7)
+-------
+- comet | New concepts | https://tabler.io/icons/icon/comet
+- flood | New concepts | https://tabler.io/icons/icon/flood
+- haze-moon | New concepts | https://tabler.io/icons/icon/haze-moon | Related only: haze
+- temperature-celsius | New concepts | https://tabler.io/icons/icon/temperature-celsius | Related only: thermometer
+- temperature-fahrenheit | New concepts | https://tabler.io/icons/icon/temperature-fahrenheit | Related only: thermometer
+- uv-index | New concepts | https://tabler.io/icons/icon/uv-index
+- whirl | New concepts | https://tabler.io/icons/icon/whirl
+
