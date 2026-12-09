@@ -1,11 +1,20 @@
 const $ = s => document.querySelector(s);
-const defaults = {color:'#171717',size:24,stroke:2,nonScaling:false,style:'outline'};
+const defaults = {color:'#171717',size:24,stroke:2,nonScaling:false,style:'outline',shape:'rounded'};
 let settings = {...defaults}, selected = 'search', filter = 'all', icons = [], page = 1, licenseText = '';
 const pageSize = 80;
 const escapeHtml = text => text.replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+function assetFor(icon,shape=settings.shape,style=settings.style){
+ if(!icon)return '';
+ return shape==='sharp'?(style==='filled'?icon.sharpFilledSvg:icon.sharpSvg):(style==='filled'?icon.filledSvg:icon.svg);
+}
+function ensureSelection(){
+ if(!assetFor(icons.find(i=>i.name===selected)))selected=icons.find(i=>assetFor(i))?.name;
+}
 function svgFor(name, overrides={}, forExport=false) {
  const s={...settings,...overrides}, icon=icons.find(i=>i.name===name); if(!icon)return '';
- const doc=new DOMParser().parseFromString(s.style==='filled'&&icon.filledSvg?icon.filledSvg:icon.svg, 'image/svg+xml'); const svg=doc.documentElement;
+ const source=assetFor(icon,s.shape,s.style);
+ if(!source)return '';
+ const doc=new DOMParser().parseFromString(source, 'image/svg+xml'); const svg=doc.documentElement;
  svg.setAttribute('width',s.size);svg.setAttribute('height',s.size);
  for(const p of [svg,...svg.querySelectorAll('[stroke]')])if(p.hasAttribute('stroke')&&p.getAttribute('stroke')!=='none'){p.setAttribute('stroke',s.color);p.setAttribute('stroke-width',s.stroke);}
  svg.querySelectorAll('path,line,rect,circle,ellipse,polyline,polygon').forEach(p=>{if(s.nonScaling)p.setAttribute('vector-effect','non-scaling-stroke');else p.removeAttribute('vector-effect');});
@@ -15,7 +24,7 @@ function svgFor(name, overrides={}, forExport=false) {
 }
 function renderGrid(){
  const query=$('#search').value.toLowerCase().trim().split(/[\s,]+/).filter(Boolean);
- const found=icons.filter(i=>(settings.style!=='filled'||i.filledSvg)&&(filter==='all'||i.category===filter)&&query.every(q=>[i.name,...i.tags].join(' ').includes(q)));
+ const found=icons.filter(i=>assetFor(i)&&(filter==='all'||i.category===filter)&&query.every(q=>[i.name,...i.tags].join(' ').includes(q)));
  if(query.length){
  const phrase=query.join('-');
  const rank=icon=>icon.name===phrase?0:icon.name.startsWith(phrase)?1:icon.name.includes(phrase)?2:3;
@@ -37,6 +46,7 @@ function syncControls(){
  $('#color').value=settings.color;$('#color-text').value=settings.color;
  for(const field of ['size','stroke']){$('#'+field).value=settings[field];$('#'+field+'-value').value=settings[field];}
  $('#non-scaling').checked=settings.nonScaling;
+ $('#icon-shape').value=settings.shape;
  document.querySelectorAll('[data-style]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.style===settings.style)));
  for(const id of ['stroke','stroke-value','non-scaling'])$('#'+id).disabled=settings.style==='filled';
 }
@@ -60,14 +70,15 @@ document.querySelectorAll('[data-color]').forEach(b=>b.onclick=()=>setColor(b.da
 for(const field of ['size','stroke'])for(const suffix of ['','-value'])$('#'+field+suffix).addEventListener('input',e=>{if(e.target.value==='')return;const n=Number(e.target.value);if(!Number.isFinite(n))return;settings[field]=field==='size'?Math.round(Math.max(16,Math.min(64,n))):Math.round(Math.max(.5,Math.min(3,n))*4)/4;syncControls();render();});
 document.querySelectorAll('[data-style]').forEach(button=>button.onclick=()=>{
  settings.style=button.dataset.style;page=1;
- if(settings.style==='filled'&&!icons.find(i=>i.name===selected)?.filledSvg)selected=icons.find(i=>i.filledSvg)?.name;
+ ensureSelection();
  syncControls();render();
 });
+$('#icon-shape').onchange=e=>{settings.shape=e.target.value;page=1;ensureSelection();syncControls();render();};
 $('#non-scaling').onchange=e=>{settings.nonScaling=e.target.checked;render();};
 $('#reset').onclick=()=>{settings={...defaults};syncControls();render();toast('Customizer reset');};
 $('#clear-search').onclick=()=>{$('#search').value='';setFilter('all');$('#search').focus();};
 $('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(svgFor(selected,{},true));toast('SVG copied to clipboard');}catch{toast('Clipboard unavailable. Use Download SVG.');}};
-$('#download').onclick=()=>{const url=URL.createObjectURL(new Blob([svgFor(selected,{},true)],{type:'image/svg+xml'}));const a=document.createElement('a');a.href=url;a.download=`pixel-${selected}${settings.style==='filled'?'-filled':''}.svg`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('SVG downloaded');};
+$('#download').onclick=()=>{const url=URL.createObjectURL(new Blob([svgFor(selected,{},true)],{type:'image/svg+xml'}));const a=document.createElement('a');a.href=url;a.download=`pixel-${selected}${settings.shape==='sharp'?'-sharp':''}${settings.style==='filled'?'-filled':''}.svg`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('SVG downloaded');};
 document.addEventListener('keydown',e=>{if((e.key==='/'||((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'))&&!panel.open&&!['INPUT','TEXTAREA'].includes(document.activeElement.tagName)){e.preventDefault();$('#search').focus();}if(e.key==='Escape'&&document.activeElement===$('#search')){$('#search').value='';renderGrid();$('#search').blur();}});
 async function init(){
  try{
